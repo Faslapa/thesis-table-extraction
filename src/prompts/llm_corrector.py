@@ -13,58 +13,59 @@ load_dotenv()
 client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 
 def correct_table_with_llm(df, error_type):
-    """
-    Sends a broken table to GPT-4 and returns the fixed version.
-    
-    Input:
-    - df: broken table as pandas DataFrame
-    - error_type: 'structural', 'completeness', or 'semantic'
-    
-    Output:
-    - fixed table as pandas DataFrame
-    - correction notes from GPT-4
-    """
     print(f"\n[LLM] Sending table to GPT-4 for {error_type} correction...")
-    
+
     prompt = get_prompt_for_error(df, error_type)
-    
+
     try:
         response = client.chat.completions.create(
             model="gpt-4o-mini",
             messages=[{"role": "user", "content": prompt}],
             temperature=0
         )
-        
+
         raw_response = response.choices[0].message.content.strip()
-        print(f"[LLM] Response received")
-        
-        # Parse JSON response
+
+        # Strip markdown code blocks if present
+        if raw_response.startswith("```"):
+            raw_response = raw_response.split("```")[1]
+            if raw_response.startswith("json"):
+                raw_response = raw_response[4:]
+
         fixed_data = json.loads(raw_response)
-        
-        # Convert back to DataFrame
+
         headers = fixed_data["headers"]
         rows = fixed_data["rows"]
-        fixed_df = pd.DataFrame(rows, columns=headers)
-        
+
+        # Fix column mismatch — pad or trim each row to match headers
+        num_cols = len(headers)
+        clean_rows = []
+        for row in rows:
+            if len(row) < num_cols:
+                row = row + [""] * (num_cols - len(row))
+            elif len(row) > num_cols:
+                row = row[:num_cols]
+            clean_rows.append(row)
+
+        fixed_df = pd.DataFrame(clean_rows, columns=headers)
         notes = fixed_data.get("correction_notes", "No notes provided")
         print(f"[LLM] Correction notes: {notes}")
-        
+
         return fixed_df, notes
-    
+
     except json.JSONDecodeError as e:
-        print(f"[LLM] Failed to parse response as JSON: {e}")
-        return df, "correction failed"
-    
+        print(f"[LLM] Failed to parse JSON: {e}")
+        return None, "correction failed"
+
     except Exception as e:
-        print(f"[LLM] API error: {e}")
-        return df, "api error"
+        print(f"[LLM] Error: {e}")
+        return None, "api error"
 
 if __name__ == "__main__":
     print("="*50)
     print("GPT-4 INTEGRATION - TEST RUN")
     print("="*50)
 
-    # Test with structural error table
     structural_table = pd.DataFrame([
         ['Cycle Name', 'KI', None, None],
         [None, None, 'Eliminate Stops', 'Decreased Idle'],
@@ -80,7 +81,3 @@ if __name__ == "__main__":
     print("\nFIXED TABLE:")
     print(fixed_df)
     print(f"\nNotes: {notes}")
-
-    print("\n" + "="*50)
-    print("GPT-4 INTEGRATION TEST COMPLETE")
-    print("="*50)
