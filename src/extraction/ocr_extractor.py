@@ -234,3 +234,30 @@ if __name__ == "__main__":
     print("\n" + "="*50)
     print("OCR EXTRACTOR TEST COMPLETE")
     print("="*50)
+
+def extract_table_from_ocr_text(text, expected_cols=None):
+    """
+    Improved parser for OCR text.
+    Uses newline separation instead of space separation.
+    """
+    lines = [line.strip() for line in text.split('\n') if line.strip()]
+    
+    if len(lines) < 2:
+        return None
+    
+    # Auto-detect number of columns from first few lines
+    if expected_cols is None:
+        expected_cols = min(len(lines), 6)
+    
+    rows = []
+    for i in range(0, len(lines), expected_cols):
+        row = lines[i:i+expected_cols]
+        while len(row) < expected_cols:
+            row.append('')
+        rows.append(row)
+    
+    if len(rows) < 2:
+        return None
+    
+    df = pd.DataFrame(rows[1:], columns=rows[0])
+    return df
