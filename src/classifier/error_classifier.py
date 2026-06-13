@@ -164,3 +164,34 @@ if __name__ == "__main__":
     print("\n" + "="*50)
     print("CLASSIFIER TEST COMPLETE")
     print("="*50)
+
+def is_worth_correcting(df):
+    """
+    Check if a table has enough real content to be worth sending to GPT-4.
+    Returns False if the table is too empty to fix.
+    """
+    if df is None or df.empty:
+        return False
+    
+    total_cells = df.size
+    if total_cells == 0:
+        return False
+    
+    # Count non-empty, non-NaN cells
+    non_empty = 0
+    for col in df.columns:
+        for val in df[col]:
+            if val is not None and str(val).strip() not in ['', 'nan', 'NaN', 'NULL']:
+                non_empty += 1
+    
+    fill_ratio = non_empty / total_cells
+    
+    # If less than 20% of cells have real content — not worth correcting
+    if fill_ratio < 0.2:
+        return False
+    
+    # If table is too small — not worth correcting
+    if df.shape[0] < 2 or df.shape[1] < 2:
+        return False
+    
+    return True

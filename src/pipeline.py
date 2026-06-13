@@ -10,24 +10,21 @@ import json
 load_dotenv()
 
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
-from classifier.error_classifier import classify_error
+from classifier.error_classifier import classify_error, is_worth_correcting
 from routing.router import route_table
 from prompts.llm_corrector import correct_table_with_llm
 from evaluation.evaluator import evaluate_correction, save_metrics
 
 def extract_tables(pdf_path):
     all_tables = {}
-
     try:
         camelot_tables = camelot.read_pdf(pdf_path, pages='all', flavor='lattice')
         for i, table in enumerate(camelot_tables):
             if table.df.shape[0] > 1 and table.df.shape[1] > 1:
                 name = f"camelot_table_{i+1}"
                 all_tables[name] = table.df
-                print(f"[Extraction] Camelot: {name} - Shape: {table.df.shape}")
     except Exception as e:
-        print(f"[Extraction] Camelot error: {e}")
-
+        pass
     try:
         with pdfplumber.open(pdf_path) as pdf:
             for page_num, page in enumerate(pdf.pages, 1):
@@ -37,10 +34,8 @@ def extract_tables(pdf_path):
                     if df.shape[0] > 1 and df.shape[1] > 1:
                         name = f"pdfplumber_page{page_num}_table{i+1}"
                         all_tables[name] = df
-                        print(f"[Extraction] pdfplumber: {name} - Shape: {df.shape}")
     except Exception as e:
-        print(f"[Extraction] pdfplumber error: {e}")
-
+        pass
     return all_tables
 
 def save_table(df, name, output_dir, subfolder="clean"):
@@ -61,13 +56,12 @@ def run_pipeline(pdf_path, output_dir="data/extracted_tables"):
         "total_tables": 0,
         "clean_tables": 0,
         "corrected_tables": 0,
+        "skipped_empty": 0,
         "failed": 0,
         "llm_calls": 0
     }
 
     metrics_log = []
-
-    # Step 1 — Extract
     tables = extract_tables(pdf_path)
     stats["total_tables"] = len(tables)
 
@@ -75,9 +69,15 @@ def run_pipeline(pdf_path, output_dir="data/extracted_tables"):
         print("No tables found.")
         return stats, []
 
-    # Step 2-4 — Classify, Route, Correct, Evaluate
     for name, df in tables.items():
         print(f"\n--- {name} ---")
+
+        # New check - skip empty tables before classification
+        if not is_worth_correcting(df):
+            print(f"[Skip] Table too empty to correct")
+            stats["skipped_empty"] += 1
+            continue
+
         route = route_table(df, name)
 
         if route["route"] == "clean":
@@ -92,7 +92,6 @@ def run_pipeline(pdf_path, output_dir="data/extracted_tables"):
                 "structural_improvement": 0.0,
                 "header_improvement": 0.0
             })
-
         else:
             error_type = route["route"]
             stats["llm_calls"] += 1
@@ -101,8 +100,6 @@ def run_pipeline(pdf_path, output_dir="data/extracted_tables"):
             if fixed_df is not None:
                 save_table(fixed_df, f"{name}_corrected", output_dir, subfolder="corrected")
                 stats["corrected_tables"] += 1
-
-                # Evaluate the correction
                 eval_metrics = evaluate_correction(df, fixed_df, error_type, name)
                 eval_metrics["pdf"] = os.path.basename(pdf_path)
                 eval_metrics["llm_used"] = True
@@ -112,11 +109,11 @@ def run_pipeline(pdf_path, output_dir="data/extracted_tables"):
                 save_table(df, f"{name}_failed", output_dir, subfolder="failed")
                 stats["failed"] += 1
 
-    # Print summary
     print("\n" + "="*50)
     print("SUMMARY")
     print("="*50)
     print(f"Total tables   : {stats['total_tables']}")
+    print(f"Skipped empty  : {stats['skipped_empty']}")
     print(f"Clean          : {stats['clean_tables']}")
     print(f"Corrected      : {stats['corrected_tables']}")
     print(f"LLM calls      : {stats['llm_calls']}")
@@ -126,7 +123,6 @@ def run_pipeline(pdf_path, output_dir="data/extracted_tables"):
     return stats, metrics_log
 
 def run_on_all_pdfs(pdf_root="data/raw_pdfs", output_dir="data/extracted_tables"):
-    """Run pipeline on all 80 PDFs and collect metrics"""
     all_stats = []
     all_metrics = []
 
@@ -147,12 +143,10 @@ def run_on_all_pdfs(pdf_root="data/raw_pdfs", output_dir="data/extracted_tables"
         except Exception as e:
             print(f"Failed on {pdf_path}: {e}")
 
-    # Save all metrics
-    save_metrics(all_metrics, "results/all_metrics.json")
+    save_metrics(all_metrics, "results/all_metrics_v2.json")
 
-    # Save summary stats
     os.makedirs("results", exist_ok=True)
-    with open("results/pipeline_stats.json", "w") as f:
+    with open("results/pipeline_stats_v2.json", "w") as f:
         json.dump(all_stats, f, indent=2)
 
     print("\n" + "="*50)
@@ -163,5 +157,4 @@ def run_on_all_pdfs(pdf_root="data/raw_pdfs", output_dir="data/extracted_tables"
     return all_stats, all_metrics
 
 if __name__ == "__main__":
-    # Test on single PDF first
     run_pipeline("data/raw_pdfs/test_table.pdf")
