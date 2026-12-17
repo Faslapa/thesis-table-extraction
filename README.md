@@ -71,7 +71,6 @@ code/tqcascade/   the package (routing, metrics, validation, correctors, cascade
 code/tests/       self-contained test suite (106 checks)
 input/            source tables for the scanned-document benchmark
 results/          saved model answers, experiment outputs and figures
-docs/             reference verification sheet for the dissertation
 ```
 
 | Module | Contents |
@@ -86,7 +85,7 @@ docs/             reference verification sheet for the dissertation
 | `extract.py` | multi-strategy extraction from real PDFs |
 | `evaluate.py`, `evaluate_holdout.py`, `evaluate_scanned.py` | the experiments |
 | `select_and_ablate.py`, `threshold_cv.py`, `ablation.py` | threshold selection, cross-validation, component ablation |
-| `report.py`, `paper_figures.py` | figures |
+| `report.py`, `figures_week2.py` | figures |
 | `run_pdf.py` | run the cascade over real PDFs |
 
 ## Getting started
@@ -116,13 +115,16 @@ All model answers are cached in `results/`, so these commands need no network an
 API key:
 
 ```bash
-python code/tqcascade/evaluate.py --out results/tqcascade_eval_gpt5 --size 80 --seed 20260804 --frontier-backend openai --frontier-model gpt-5 --offline
+python code/tqcascade/evaluate.py --out results/tqcascade_eval_gpt5 --size 80 --seed 20260804 --frontier-backend openai --frontier-model gpt-5 --rule-vs-llm-size 25 --offline
 python code/tqcascade/select_and_ablate.py --eval-dir results/tqcascade_eval_gpt5
 python code/tqcascade/threshold_cv.py --eval-dir results/tqcascade_eval_gpt5
 python code/tqcascade/evaluate_holdout.py --out results/tqcascade_holdout --size 80 --seed 20260919 --offline
 python code/tqcascade/evaluate_scanned.py --out results/tqcascade_scanned_v2 --offline
-python code/tqcascade/paper_figures.py --eval-dir results/tqcascade_eval_gpt5 --scanned-dir results/tqcascade_scanned_v2 --out results/figures
+python code/tqcascade/figures_week2.py --eval-dir results/tqcascade_eval_gpt5 --scanned-dir results/tqcascade_scanned_v2 --out results/regenerated_figures
 ```
+
+`--rule-vs-llm-size 25` matches the 25-table rules-vs-LLM experiment reported in the
+dissertation (the script's default is 30).
 
 New model calls need [Ollama](https://ollama.com) with `qwen2.5:7b` and an
 `OPENAI_API_KEY`. Drop `--offline` to make them.
