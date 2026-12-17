@@ -1,0 +1,8 @@
+pandas
+matplotlib
+pillow
+pdfplumber
+camelot-py
+opencv-python-headless
+pytesseract
+openai

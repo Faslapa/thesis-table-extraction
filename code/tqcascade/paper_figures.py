@@ -1,4 +1,4 @@
-"""Figures for the week-2 results: baselines, error types, scanned, ablation, thresholds."""
+"""Figures for the paper: baselines, error types, scanned, ablation, thresholds."""
 
 from __future__ import annotations
 
@@ -204,14 +204,14 @@ def main() -> int:
     grid = json.loads((base / "threshold_sweep_grid.json").read_text())
     scanned = json.loads((Path(args.scanned_dir) / "results.json").read_text())
 
-    fig_baselines(results, out_dir / "w2_baselines.png")
-    fig_error_types(breakdown, out_dir / "w2_error_types.png")
-    fig_scanned(scanned, out_dir / "w2_scanned.png")
-    fig_ablation(selection_ablation["ablation"], out_dir / "w2_ablation.png")
-    fig_thresholds(grid, selection_ablation["threshold_selection"], out_dir / "w2_thresholds.png")
+    fig_baselines(results, out_dir / "fig_baselines.png")
+    fig_error_types(breakdown, out_dir / "fig_error_types.png")
+    fig_scanned(scanned, out_dir / "fig_scanned.png")
+    fig_ablation(selection_ablation["ablation"], out_dir / "fig_ablation.png")
+    fig_thresholds(grid, selection_ablation["threshold_selection"], out_dir / "fig_thresholds.png")
 
     print(f"Figures written to {out_dir}")
-    for path in sorted(out_dir.glob("w2_*.png")):
+    for path in sorted(out_dir.glob("fig_*.png")):
         print(f"  {path.name}")
     return 0
 
