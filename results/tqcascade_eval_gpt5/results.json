@@ -1,0 +1,825 @@
+{
+  "config": {
+    "benchmark_size": 80,
+    "seed": 20260804,
+    "local_model": "qwen2.5:7b",
+    "frontier_model": "gpt-5",
+    "policy": {
+      "accept": 0.8,
+      "rule": 0.65,
+      "local": 0.5
+    },
+    "llm_enabled": true
+  },
+  "e1_signal_validity": {
+    "n": 80,
+    "spearman_candidate_score_vs_teds": 0.9147,
+    "spearman_tqi_vs_teds": 0.9147,
+    "spearman_extended_score_vs_teds": 0.9147,
+    "component_correlations": {
+      "row_width_consistency": 0.6909,
+      "completeness": 0.7022,
+      "numeric_body_ratio": 0.7411
+    },
+    "mean_score_by_severity": {
+      "clean": 0.9073,
+      "light": 0.8231,
+      "moderate": 0.7357,
+      "severe": 0.7058
+    }
+  },
+  "e2_overcorrection": {
+    "accepted_tables": 41,
+    "accepted_truly_undamaged": 20,
+    "accepted_but_damaged": 21,
+    "evaluated": 41,
+    "mean_teds_delta_if_llm_applied": 0.0051,
+    "median_teds_delta": 0.0,
+    "harmed": 7,
+    "helped": 7,
+    "unchanged": 27,
+    "harm_rate": 0.1707,
+    "tables_with_numeric_damage": 15,
+    "would_be_caught_by_validation": 7,
+    "on_truly_undamaged_tables": {
+      "evaluated": 20,
+      "mean_teds_delta_if_llm_applied": 0.0,
+      "median_teds_delta": 0.0,
+      "harmed": 0,
+      "helped": 0,
+      "unchanged": 20,
+      "harm_rate": 0.0,
+      "tables_with_numeric_damage": 0,
+      "would_be_caught_by_validation": 0
+    },
+    "on_false_accepts": {
+      "evaluated": 21,
+      "mean_teds_delta_if_llm_applied": 0.0099,
+      "median_teds_delta": 0.0,
+      "harmed": 7,
+      "helped": 7,
+      "unchanged": 7,
+      "harm_rate": 0.3333,
+      "tables_with_numeric_damage": 15,
+      "would_be_caught_by_validation": 7
+    },
+    "frontier_on_truly_undamaged": {
+      "evaluated": 20,
+      "mean_teds_delta_if_llm_applied": 0.0,
+      "median_teds_delta": 0.0,
+      "harmed": 0,
+      "helped": 0,
+      "unchanged": 20,
+      "harm_rate": 0.0,
+      "tables_with_numeric_damage": 0,
+      "would_be_caught_by_validation": 0
+    }
+  },
+  "e3_rule_vs_llm": {
+    "fault": "split_header",
+    "n": 25,
+    "mean_teds_before": 0.844,
+    "rule_based_repair": {
+      "mean_teds_after": 1.0,
+      "mean_teds_gain": 0.156,
+      "solved_exactly": 25,
+      "made_worse": 0,
+      "mean_numeric_preservation": 1.0,
+      "validation_pass_rate": 1.0,
+      "mean_latency_seconds": 0.0
+    },
+    "local_llm_review": {
+      "mean_teds_after": 0.8186,
+      "mean_teds_gain": -0.0254,
+      "solved_exactly": 2,
+      "made_worse": 23,
+      "mean_numeric_preservation": 1.0,
+      "validation_pass_rate": 0.08,
+      "mean_latency_seconds": 15.208
+    },
+    "frontier_llm_escalation": {
+      "mean_teds_after": 1.0,
+      "mean_teds_gain": 0.156,
+      "solved_exactly": 25,
+      "made_worse": 0,
+      "mean_numeric_preservation": 1.0,
+      "validation_pass_rate": 1.0,
+      "mean_latency_seconds": 10.088
+    }
+  },
+  "e3b_rule_vs_llm_ocr": {
+    "fault": "ocr_noise",
+    "n": 20,
+    "mean_teds_before": 0.9879,
+    "rule_based_repair": {
+      "mean_teds_after": 0.9879,
+      "mean_teds_gain": 0.0,
+      "solved_exactly": 0,
+      "made_worse": 0,
+      "mean_numeric_preservation": 0.9031,
+      "validation_pass_rate": 1.0,
+      "mean_latency_seconds": 0.0
+    },
+    "local_llm_review": {
+      "mean_teds_after": 0.9603,
+      "mean_teds_gain": -0.0276,
+      "solved_exactly": 1,
+      "made_worse": 4,
+      "mean_numeric_preservation": 0.8769,
+      "validation_pass_rate": 0.8,
+      "mean_latency_seconds": 12.067
+    },
+    "frontier_llm_escalation": {
+      "mean_teds_after": 0.9879,
+      "mean_teds_gain": 0.0,
+      "solved_exactly": 0,
+      "made_worse": 0,
+      "mean_numeric_preservation": 0.9031,
+      "validation_pass_rate": 1.0,
+      "mean_latency_seconds": 14.304
+    }
+  },
+  "e4_escalation": {
+    "with_escalation": {
+      "total_cost": 1.14,
+      "cost_per_table": 0.01425,
+      "mean_teds_before": 0.8395,
+      "mean_teds_after": 0.9005,
+      "mean_teds_gain": 0.061,
+      "mean_teds_fi_after": 0.8972,
+      "damaged_n": 60,
+      "mean_teds_damaged_before": 0.786,
+      "mean_teds_damaged_after": 0.8674,
+      "tier_counts": {
+        "accept_without_llm": 41,
+        "rule_based_repair": 23,
+        "local_llm_review": 8,
+        "frontier_llm_escalation": 7,
+        "human_review_required": 1
+      },
+      "human_review_count": 1,
+      "frontier_count": 7,
+      "n": 80
+    },
+    "without_escalation": {
+      "total_cost": 6.0,
+      "cost_per_table": 0.075,
+      "mean_teds_before": 0.8395,
+      "mean_teds_after": 0.8898,
+      "mean_teds_gain": 0.0503,
+      "mean_teds_fi_after": 0.8862,
+      "damaged_n": 60,
+      "mean_teds_damaged_before": 0.786,
+      "mean_teds_damaged_after": 0.8531,
+      "tier_counts": {
+        "accept_without_llm": 41,
+        "rule_based_repair": 23,
+        "human_review_required": 12,
+        "local_llm_review": 4
+      },
+      "human_review_count": 12,
+      "frontier_count": 0,
+      "n": 80
+    },
+    "human_review_absorbed": 11,
+    "human_review_absorbed_pct": 91.67,
+    "extra_monetary_cost": -4.86,
+    "teds_gain_from_escalation": 0.0107
+  },
+  "e5_threshold_sweep": {
+    "configurations_evaluated": 381,
+    "default": {
+      "accept": 0.8,
+      "rule": 0.65,
+      "local": 0.5,
+      "cost_per_table": 0.01425,
+      "total_cost": 1.14,
+      "mean_teds": 0.9005,
+      "mean_teds_damaged": 0.8674,
+      "human_review": 1,
+      "frontier_calls": 7
+    },
+    "default_on_pareto_frontier": false,
+    "dominating_configurations": [
+      {
+        "accept": 0.65,
+        "rule": 0.65,
+        "local": 0.65,
+        "cost_per_table": 0.003,
+        "total_cost": 0.24,
+        "mean_teds": 0.9011,
+        "mean_teds_damaged": 0.8681,
+        "human_review": 0,
+        "frontier_calls": 3
+      },
+      {
+        "accept": 0.7,
+        "rule": 0.65,
+        "local": 0.65,
+        "cost_per_table": 0.01225,
+        "total_cost": 0.98,
+        "mean_teds": 0.9058,
+        "mean_teds_damaged": 0.8744,
+        "human_review": 1,
+        "frontier_calls": 5
+      },
+      {
+        "accept": 0.7,
+        "rule": 0.7,
+        "local": 0.6,
+        "cost_per_table": 0.01325,
+        "total_cost": 1.06,
+        "mean_teds": 0.9027,
+        "mean_teds_damaged": 0.8703,
+        "human_review": 1,
+        "frontier_calls": 6
+      },
+      {
+        "accept": 0.75,
+        "rule": 0.65,
+        "local": 0.6,
+        "cost_per_table": 0.01325,
+        "total_cost": 1.06,
+        "mean_teds": 0.9023,
+        "mean_teds_damaged": 0.8697,
+        "human_review": 1,
+        "frontier_calls": 6
+      },
+      {
+        "accept": 0.75,
+        "rule": 0.6,
+        "local": 0.6,
+        "cost_per_table": 0.01325,
+        "total_cost": 1.06,
+        "mean_teds": 0.901,
+        "mean_teds_damaged": 0.8681,
+        "human_review": 1,
+        "frontier_calls": 6
+      }
+    ],
+    "dominating_count": 5,
+    "pareto_frontier": [
+      {
+        "accept": 0.6,
+        "rule": 0.45,
+        "local": 0.25,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.45,
+        "local": 0.3,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.45,
+        "local": 0.35,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.45,
+        "local": 0.4,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.45,
+        "local": 0.45,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.5,
+        "local": 0.25,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.5,
+        "local": 0.3,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.5,
+        "local": 0.35,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.5,
+        "local": 0.4,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.5,
+        "local": 0.45,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.5,
+        "local": 0.5,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.55,
+        "local": 0.25,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.55,
+        "local": 0.3,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.55,
+        "local": 0.35,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.55,
+        "local": 0.4,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.55,
+        "local": 0.45,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.55,
+        "local": 0.5,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.55,
+        "local": 0.55,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.6,
+        "local": 0.25,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.6,
+        "local": 0.3,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.6,
+        "local": 0.35,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.6,
+        "local": 0.4,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.6,
+        "local": 0.45,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.6,
+        "local": 0.5,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.6,
+        "local": 0.55,
+        "cost_per_table": 0.0,
+        "total_cost": 0.0,
+        "mean_teds": 0.8925,
+        "mean_teds_damaged": 0.8566,
+        "human_review": 0,
+        "frontier_calls": 0
+      },
+      {
+        "accept": 0.6,
+        "rule": 0.6,
+        "local": 0.6,
+        "cost_per_table": 0.001,
+        "total_cost": 0.08,
+        "mean_teds": 0.8962,
+        "mean_teds_damaged": 0.8616,
+        "human_review": 0,
+        "frontier_calls": 1
+      },
+      {
+        "accept": 0.65,
+        "rule": 0.65,
+        "local": 0.65,
+        "cost_per_table": 0.003,
+        "total_cost": 0.24,
+        "mean_teds": 0.9011,
+        "mean_teds_damaged": 0.8681,
+        "human_review": 0,
+        "frontier_calls": 3
+      },
+      {
+        "accept": 0.7,
+        "rule": 0.65,
+        "local": 0.65,
+        "cost_per_table": 0.01225,
+        "total_cost": 0.98,
+        "mean_teds": 0.9058,
+        "mean_teds_damaged": 0.8744,
+        "human_review": 1,
+        "frontier_calls": 5
+      },
+      {
+        "accept": 0.7,
+        "rule": 0.7,
+        "local": 0.65,
+        "cost_per_table": 0.01525,
+        "total_cost": 1.22,
+        "mean_teds": 0.9086,
+        "mean_teds_damaged": 0.8781,
+        "human_review": 1,
+        "frontier_calls": 8
+      },
+      {
+        "accept": 0.8,
+        "rule": 0.65,
+        "local": 0.65,
+        "cost_per_table": 0.01725,
+        "total_cost": 1.38,
+        "mean_teds": 0.9101,
+        "mean_teds_damaged": 0.8801,
+        "human_review": 1,
+        "frontier_calls": 10
+      },
+      {
+        "accept": 0.75,
+        "rule": 0.7,
+        "local": 0.65,
+        "cost_per_table": 0.01825,
+        "total_cost": 1.46,
+        "mean_teds": 0.911,
+        "mean_teds_damaged": 0.8813,
+        "human_review": 1,
+        "frontier_calls": 11
+      },
+      {
+        "accept": 0.8,
+        "rule": 0.7,
+        "local": 0.65,
+        "cost_per_table": 0.02025,
+        "total_cost": 1.62,
+        "mean_teds": 0.9129,
+        "mean_teds_damaged": 0.8839,
+        "human_review": 1,
+        "frontier_calls": 13
+      },
+      {
+        "accept": 0.85,
+        "rule": 0.65,
+        "local": 0.65,
+        "cost_per_table": 0.0275,
+        "total_cost": 2.2,
+        "mean_teds": 0.9168,
+        "mean_teds_damaged": 0.8891,
+        "human_review": 2,
+        "frontier_calls": 13
+      },
+      {
+        "accept": 0.95,
+        "rule": 0.65,
+        "local": 0.65,
+        "cost_per_table": 0.0285,
+        "total_cost": 2.28,
+        "mean_teds": 0.917,
+        "mean_teds_damaged": 0.8893,
+        "human_review": 2,
+        "frontier_calls": 14
+      },
+      {
+        "accept": 0.85,
+        "rule": 0.7,
+        "local": 0.65,
+        "cost_per_table": 0.0305,
+        "total_cost": 2.44,
+        "mean_teds": 0.9196,
+        "mean_teds_damaged": 0.8929,
+        "human_review": 2,
+        "frontier_calls": 16
+      },
+      {
+        "accept": 0.95,
+        "rule": 0.7,
+        "local": 0.65,
+        "cost_per_table": 0.0315,
+        "total_cost": 2.52,
+        "mean_teds": 0.9198,
+        "mean_teds_damaged": 0.8931,
+        "human_review": 2,
+        "frontier_calls": 17
+      },
+      {
+        "accept": 0.85,
+        "rule": 0.7,
+        "local": 0.7,
+        "cost_per_table": 0.03975,
+        "total_cost": 3.18,
+        "mean_teds": 0.9199,
+        "mean_teds_damaged": 0.8932,
+        "human_review": 3,
+        "frontier_calls": 18
+      },
+      {
+        "accept": 0.95,
+        "rule": 0.7,
+        "local": 0.7,
+        "cost_per_table": 0.04075,
+        "total_cost": 3.26,
+        "mean_teds": 0.92,
+        "mean_teds_damaged": 0.8934,
+        "human_review": 3,
+        "frontier_calls": 19
+      }
+    ]
+  },
+  "e6_baselines": {
+    "baselines": {
+      "no_post_processing": {
+        "total_cost": 0.0,
+        "cost_per_table": 0.0,
+        "mean_teds": 0.8395,
+        "validation_failures": 0
+      },
+      "all_rule_naive": {
+        "total_cost": 0.0,
+        "cost_per_table": 0.0,
+        "mean_teds": 0.8951,
+        "mean_numeric_preservation_vs_input": 1.0,
+        "validation_failures": 0
+      },
+      "all_local_llm_naive": {
+        "total_cost": 0.0,
+        "cost_per_table": 0.0,
+        "mean_teds": 0.8568,
+        "mean_numeric_preservation_vs_input": 0.9589,
+        "validation_failures": 0
+      },
+      "all_frontier_llm_naive": {
+        "total_cost": 6.4,
+        "cost_per_table": 0.08,
+        "mean_teds": 0.9424,
+        "mean_numeric_preservation_vs_input": 1.0,
+        "validation_failures": 0
+      },
+      "all_rule_validated": {
+        "total_cost": 0.5,
+        "cost_per_table": 0.00625,
+        "mean_teds": 0.8914,
+        "mean_numeric_preservation_vs_input": 1.0,
+        "validation_failures": 1
+      },
+      "all_local_llm_validated": {
+        "total_cost": 14.0,
+        "cost_per_table": 0.175,
+        "mean_teds": 0.8694,
+        "mean_numeric_preservation_vs_input": 1.0,
+        "validation_failures": 28
+      },
+      "all_frontier_llm_validated": {
+        "total_cost": 9.9,
+        "cost_per_table": 0.12375,
+        "mean_teds": 0.9188,
+        "mean_numeric_preservation_vs_input": 1.0,
+        "validation_failures": 7
+      },
+      "tq_cascade": {
+        "total_cost": 1.14,
+        "cost_per_table": 0.01425,
+        "mean_teds": 0.9005,
+        "validation_failures": 1
+      }
+    },
+    "cascade_vs": {
+      "all_frontier_llm_naive": {
+        "cost_saving": 5.26,
+        "cost_saving_pct": 82.19,
+        "teds_difference": -0.0419
+      },
+      "all_frontier_llm_validated": {
+        "cost_saving": 8.76,
+        "cost_saving_pct": 88.48,
+        "teds_difference": -0.0183
+      },
+      "all_local_llm_naive": {
+        "cost_saving": -1.14,
+        "cost_saving_pct": null,
+        "teds_difference": 0.0437
+      }
+    }
+  },
+  "e7_disagreement": {
+    "n": 150,
+    "disagreement_rate": 0.02,
+    "flagged": {
+      "n": 3,
+      "mean_selected_teds": 0.8909,
+      "mean_candidate_score": 0.814,
+      "pct_perfect": 33.33
+    },
+    "not_flagged": {
+      "n": 147,
+      "mean_selected_teds": 0.9773,
+      "mean_candidate_score": 0.8872,
+      "pct_perfect": 71.43
+    },
+    "teds_gap": 0.0864,
+    "accepted_but_damaged": 40,
+    "accepted_but_damaged_caught_by_disagreement": 0,
+    "recall_on_accepted_damage": 0.0,
+    "accepted_flagged_total": 1,
+    "precision_on_accepted_flags": 0.0
+  },
+  "e8_validation_ablation": {
+    "tables_where_a_model_ran": 39,
+    "with_validation": {
+      "mean_teds": 0.9005,
+      "mean_teds_damaged_only": 0.8674,
+      "mean_numeric_preservation": 0.8871,
+      "tables_with_damaged_numbers": 30
+    },
+    "without_validation": {
+      "mean_teds": 0.8869,
+      "mean_numeric_preservation": 0.8661,
+      "tables_with_damaged_numbers": 32,
+      "tables_made_worse_than_input": 0
+    },
+    "teds_protected_by_validation": 0.0136,
+    "numeric_damage_prevented": 2
+  },
+  "e9_free_rules_on_accept": {
+    "accepted_tables": 41,
+    "accepted_tables_repaired_for_free": 5,
+    "mean_teds_with_free_rules": 0.9005,
+    "mean_teds_without": 0.8934,
+    "teds_gain": 0.0071,
+    "extra_cost": 0.0
+  },
+  "routing_distribution": {
+    "total_cost": 1.14,
+    "cost_per_table": 0.01425,
+    "mean_teds_before": 0.8395,
+    "mean_teds_after": 0.9005,
+    "mean_teds_gain": 0.061,
+    "mean_teds_fi_after": 0.8972,
+    "damaged_n": 60,
+    "mean_teds_damaged_before": 0.786,
+    "mean_teds_damaged_after": 0.8674,
+    "tier_counts": {
+      "accept_without_llm": 41,
+      "rule_based_repair": 23,
+      "local_llm_review": 8,
+      "frontier_llm_escalation": 7,
+      "human_review_required": 1
+    },
+    "human_review_count": 1,
+    "frontier_count": 7,
+    "n": 80
+  }
+}

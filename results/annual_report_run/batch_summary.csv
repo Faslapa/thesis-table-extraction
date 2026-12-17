@@ -1,0 +1,2 @@
+pdf,pages_total,candidate_pages,tables_processed,tier_counts,tier_counts_labelled,escalated_tables,disagreement_flags,model_spend,all_frontier_model_spend,model_spend_saving,model_spend_saving_pct,human_review_tables,human_review_cost,total_cost_including_human_time,elapsed_seconds
+inputs/pdfs/Annual-statistical-report-2023-2024.pdf,33,31,31,"{""reject_non_table"": 4, ""accept_without_llm"": 26, ""local_llm_review"": 1}","{""Rejected (not a table)"": 4, ""Accepted (no model)"": 26, ""Local open-weights LLM"": 1}",1,4,0.0,2.48,2.48,100.0,0,0.0,0.0,15.3

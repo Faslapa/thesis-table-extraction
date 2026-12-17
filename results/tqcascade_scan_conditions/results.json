@@ -1,0 +1,122 @@
+[
+  {
+    "dpi": 260,
+    "fontsize": 13,
+    "n": 30,
+    "mean_teds_before_repair": 0.9773,
+    "tables_read_exactly": 25,
+    "tables_below_0_90": 4,
+    "mean_numeric_preservation": 0.9963,
+    "accepted_at_0_80": 30,
+    "candidate_score_min": 0.812,
+    "candidate_score_max": 0.91,
+    "spearman_score_vs_teds": 0.5595,
+    "by_severity": {
+      "light": 0.9995,
+      "moderate": 0.9804,
+      "heavy": 0.9444
+    },
+    "overflowing_cells_in_render": 0,
+    "scans_without_candidate": 0
+  },
+  {
+    "dpi": 200,
+    "fontsize": 10,
+    "n": 30,
+    "mean_teds_before_repair": 0.9771,
+    "tables_read_exactly": 19,
+    "tables_below_0_90": 3,
+    "mean_numeric_preservation": 0.9699,
+    "accepted_at_0_80": 29,
+    "candidate_score_min": 0.766,
+    "candidate_score_max": 0.91,
+    "spearman_score_vs_teds": 0.5706,
+    "by_severity": {
+      "light": 0.9928,
+      "moderate": 0.9815,
+      "heavy": 0.9516
+    },
+    "overflowing_cells_in_render": 0,
+    "scans_without_candidate": 0
+  },
+  {
+    "dpi": 150,
+    "fontsize": 10,
+    "n": 30,
+    "mean_teds_before_repair": 0.9745,
+    "tables_read_exactly": 7,
+    "tables_below_0_90": 2,
+    "mean_numeric_preservation": 0.888,
+    "accepted_at_0_80": 30,
+    "candidate_score_min": 0.862,
+    "candidate_score_max": 0.91,
+    "spearman_score_vs_teds": 0.5132,
+    "by_severity": {
+      "light": 0.9851,
+      "moderate": 0.9727,
+      "heavy": 0.9622
+    },
+    "overflowing_cells_in_render": 0,
+    "scans_without_candidate": 0
+  },
+  {
+    "dpi": 150,
+    "fontsize": 8,
+    "n": 30,
+    "mean_teds_before_repair": 0.9668,
+    "tables_read_exactly": 1,
+    "tables_below_0_90": 0,
+    "mean_numeric_preservation": 0.7903,
+    "accepted_at_0_80": 30,
+    "candidate_score_min": 0.862,
+    "candidate_score_max": 0.91,
+    "spearman_score_vs_teds": 0.0952,
+    "by_severity": {
+      "light": 0.9815,
+      "moderate": 0.9711,
+      "heavy": 0.9428
+    },
+    "overflowing_cells_in_render": 0,
+    "scans_without_candidate": 0
+  },
+  {
+    "dpi": 120,
+    "fontsize": 9,
+    "n": 30,
+    "mean_teds_before_repair": 0.9253,
+    "tables_read_exactly": 0,
+    "tables_below_0_90": 9,
+    "mean_numeric_preservation": 0.6977,
+    "accepted_at_0_80": 30,
+    "candidate_score_min": 0.821,
+    "candidate_score_max": 0.91,
+    "spearman_score_vs_teds": 0.3848,
+    "by_severity": {
+      "light": 0.9275,
+      "moderate": 0.951,
+      "heavy": 0.8968
+    },
+    "overflowing_cells_in_render": 0,
+    "scans_without_candidate": 0
+  },
+  {
+    "dpi": 100,
+    "fontsize": 9,
+    "n": 30,
+    "mean_teds_before_repair": 0.7396,
+    "tables_read_exactly": 0,
+    "tables_below_0_90": 25,
+    "mean_numeric_preservation": 0.306,
+    "accepted_at_0_80": 21,
+    "candidate_score_min": 0.636,
+    "candidate_score_max": 0.895,
+    "spearman_score_vs_teds": 0.922,
+    "by_severity": {
+      "light": 0.8492,
+      "moderate": 0.82,
+      "heavy": 0.513
+    },
+    "overflowing_cells_in_render": 0,
+    "scans_without_candidate": 0
+  }
+]

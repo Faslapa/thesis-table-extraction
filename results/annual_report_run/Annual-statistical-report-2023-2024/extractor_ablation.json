@@ -1,0 +1,165 @@
+{
+  "pages": 31,
+  "all_extractors": {
+    "methods": [
+      "camelot_lattice",
+      "camelot_stream",
+      "pdfplumber_lines",
+      "pdfplumber_text"
+    ],
+    "pages_with_a_candidate": 31,
+    "mean_best_score": 0.7893,
+    "median_best_score": 0.875,
+    "accepted_pages": 26,
+    "tier_counts": {
+      "reject_non_table": 4,
+      "accept_without_llm": 26,
+      "rule_based_repair": 1
+    }
+  },
+  "single_extractors": [
+    {
+      "methods": [
+        "camelot_lattice"
+      ],
+      "pages_with_a_candidate": 28,
+      "mean_best_score": 0.7233,
+      "median_best_score": 0.82,
+      "accepted_pages": 23,
+      "tier_counts": {
+        "reject_non_table": 1,
+        "no_candidate": 3,
+        "accept_without_llm": 23,
+        "rule_based_repair": 4
+      }
+    },
+    {
+      "methods": [
+        "pdfplumber_lines"
+      ],
+      "pages_with_a_candidate": 28,
+      "mean_best_score": 0.6896,
+      "median_best_score": 0.75,
+      "accepted_pages": 14,
+      "tier_counts": {
+        "reject_non_table": 1,
+        "no_candidate": 3,
+        "accept_without_llm": 14,
+        "local_llm_review": 13
+      }
+    },
+    {
+      "methods": [
+        "camelot_stream"
+      ],
+      "pages_with_a_candidate": 31,
+      "mean_best_score": 0.5436,
+      "median_best_score": 0.634,
+      "accepted_pages": 4,
+      "tier_counts": {
+        "reject_non_table": 4,
+        "local_llm_review": 8,
+        "rule_based_repair": 6,
+        "frontier_llm_escalation": 9,
+        "accept_without_llm": 4
+      }
+    },
+    {
+      "methods": [
+        "pdfplumber_text"
+      ],
+      "pages_with_a_candidate": 31,
+      "mean_best_score": 0.2895,
+      "median_best_score": 0.29,
+      "accepted_pages": 0,
+      "tier_counts": {
+        "reject_non_table": 4,
+        "frontier_llm_escalation": 27
+      }
+    }
+  ],
+  "best_pairs": [
+    {
+      "methods": [
+        "camelot_lattice",
+        "pdfplumber_lines"
+      ],
+      "pages_with_a_candidate": 28,
+      "mean_best_score": 0.7719,
+      "median_best_score": 0.875,
+      "accepted_pages": 26,
+      "tier_counts": {
+        "reject_non_table": 1,
+        "no_candidate": 3,
+        "accept_without_llm": 26,
+        "rule_based_repair": 1
+      }
+    },
+    {
+      "methods": [
+        "camelot_lattice",
+        "pdfplumber_text"
+      ],
+      "pages_with_a_candidate": 31,
+      "mean_best_score": 0.7406,
+      "median_best_score": 0.82,
+      "accepted_pages": 23,
+      "tier_counts": {
+        "reject_non_table": 4,
+        "accept_without_llm": 23,
+        "rule_based_repair": 4
+      }
+    },
+    {
+      "methods": [
+        "camelot_lattice",
+        "camelot_stream"
+      ],
+      "pages_with_a_candidate": 31,
+      "mean_best_score": 0.7233,
+      "median_best_score": 0.82,
+      "accepted_pages": 23,
+      "tier_counts": {
+        "reject_non_table": 4,
+        "accept_without_llm": 23,
+        "rule_based_repair": 4
+      }
+    },
+    {
+      "methods": [
+        "camelot_stream",
+        "pdfplumber_lines"
+      ],
+      "pages_with_a_candidate": 31,
+      "mean_best_score": 0.7233,
+      "median_best_score": 0.811,
+      "accepted_pages": 16,
+      "tier_counts": {
+        "reject_non_table": 4,
+        "accept_without_llm": 16,
+        "rule_based_repair": 4,
+        "local_llm_review": 7
+      }
+    },
+    {
+      "methods": [
+        "pdfplumber_lines",
+        "pdfplumber_text"
+      ],
+      "pages_with_a_candidate": 31,
+      "mean_best_score": 0.7069,
+      "median_best_score": 0.75,
+      "accepted_pages": 14,
+      "tier_counts": {
+        "reject_non_table": 4,
+        "accept_without_llm": 14,
+        "local_llm_review": 13
+      }
+    }
+  ],
+  "gain_over_best_single": {
+    "best_single": "camelot_lattice",
+    "mean_score_gain": 0.066,
+    "accepted_page_gain": 3
+  }
+}

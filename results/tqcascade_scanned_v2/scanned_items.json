@@ -1,0 +1,7222 @@
+[
+  {
+    "item_id": "scan_year_series_000",
+    "ground_truth": [
+      [
+        "Category",
+        "2019-20",
+        "2020-21",
+        "2021-22",
+        "2022-23"
+      ],
+      [
+        "Base metals",
+        "4,838",
+        "6,246",
+        "6,770",
+        "8,523"
+      ],
+      [
+        "Petroleum products",
+        "8,094",
+        "3,983",
+        "7,702",
+        "7,050"
+      ],
+      [
+        "Textiles and garments",
+        "1,151",
+        "6,478",
+        "3,939",
+        "2,354"
+      ],
+      [
+        "Transport equipment",
+        "2,509",
+        "8,741",
+        "840",
+        "1,198"
+      ],
+      [
+        "Tea exports",
+        "159",
+        "6,102",
+        "2,256",
+        "920"
+      ],
+      [
+        "Plastic articles",
+        "4,474",
+        "3,240",
+        "1,954",
+        "3,676"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 7,
+        "empty_cell_ratio": 0.143,
+        "row_width_consistency": 0.857,
+        "numeric_body_ratio": 0.649,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.795,
+        "candidate_score": 0.765,
+        "table": [
+          [
+            "",
+            "Category",
+            "",
+            "2019-20",
+            "2020-21",
+            "2021-22",
+            "2022-23"
+          ],
+          [
+            "Base",
+            "metals",
+            "",
+            "4,838",
+            "6,246",
+            "6,770",
+            "8,523"
+          ],
+          [
+            "Petroleum",
+            "",
+            "products",
+            "8,094",
+            "3,983",
+            "7,702",
+            "7,050"
+          ],
+          [
+            "Textiles",
+            "and",
+            "garments",
+            "1,151",
+            "6,478",
+            "3,939",
+            "2,354"
+          ],
+          [
+            "Transport",
+            "",
+            "equipment",
+            "2,509",
+            "8,741",
+            "840",
+            "1,198"
+          ],
+          [
+            "Tea",
+            "exports",
+            "",
+            "159",
+            "6,102",
+            "2,256",
+            "920"
+          ],
+          [
+            "Plastic",
+            "articles",
+            "",
+            "4,474",
+            "3,240",
+            "1,954",
+            "3,676"
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 5,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.8,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.94,
+        "candidate_score": 0.91,
+        "table": [
+          [
+            "Category",
+            "2019-20",
+            "2020-21",
+            "2021-22",
+            "2022-23"
+          ],
+          [
+            "Base metals",
+            "4,838",
+            "6,246",
+            "6,770",
+            "8,523"
+          ],
+          [
+            "Petroleum products",
+            "8,094",
+            "3,983",
+            "7,702",
+            "7,050"
+          ],
+          [
+            "Textiles and garments",
+            "1,151",
+            "6,478",
+            "3,939",
+            "2,354"
+          ],
+          [
+            "Transport equipment",
+            "2,509",
+            "8,741",
+            "840",
+            "1,198"
+          ],
+          [
+            "Tea exports",
+            "159",
+            "6,102",
+            "2,256",
+            "920"
+          ],
+          [
+            "Plastic articles",
+            "4,474",
+            "3,240",
+            "1,954",
+            "3,676"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_year_series_000_scan.jpg",
+    "ruled": true,
+    "severity": "light",
+    "overflowing_cells": 0,
+    "style": "year_series"
+  },
+  {
+    "item_id": "scan_grouped_measures_001",
+    "ground_truth": [
+      [
+        "Region",
+        "Sector",
+        "2020-21 Production (000 tonnes)",
+        "2020-21 Value of sales ($ million)",
+        "2021-22 Production (000 tonnes)",
+        "2021-22 Value of sales ($ million)"
+      ],
+      [
+        "Uva Province",
+        "Mining",
+        "37.0",
+        "4,793",
+        "37.7",
+        "1,888"
+      ],
+      [
+        "Southern Province",
+        "Mining",
+        "44.0",
+        "2,021",
+        "71.8",
+        "6,565"
+      ],
+      [
+        "Western Province",
+        "Quarrying",
+        "64.8",
+        "7,359",
+        "7.6",
+        "8,144"
+      ],
+      [
+        "North Western",
+        "Processing",
+        "62.5",
+        "2,985",
+        "75.3",
+        "2,187"
+      ],
+      [
+        "Gampaha District",
+        "Quarrying",
+        "49.6",
+        "2,744",
+        "59.0",
+        "4,673"
+      ],
+      [
+        "North Central",
+        "Mining",
+        "1.5",
+        "8,319",
+        "76.5",
+        "7,811"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 19,
+        "empty_cell_ratio": 0.549,
+        "row_width_consistency": 0.476,
+        "numeric_body_ratio": 0.571,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.497,
+        "candidate_score": 0.417,
+        "table": [
+          [
+            "",
+            "Region",
+            "Sector",
+            "2020-21",
+            "Production",
+            "(000",
+            "tonnes)",
+            "2020-21",
+            "Value",
+            "of sales",
+            "($ million)",
+            "2021-22",
+            "Production",
+            "(000",
+            "tonnes)",
+            "2021-22",
+            "Value",
+            "of sales",
+            "($ million)"
+          ],
+          [
+            "Uva",
+            "Province",
+            "Mining",
+            "37.0",
+            "",
+            "",
+            "",
+            "4,793",
+            "",
+            "",
+            "",
+            "37.7",
+            "",
+            "",
+            "",
+            "1,888",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Southern",
+            "Province",
+            "Mining",
+            "44.0",
+            "",
+            "",
+            "",
+            "2,021",
+            "",
+            "",
+            "",
+            "71.8",
+            "",
+            "",
+            "",
+            "6,565",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Western",
+            "Province",
+            "Quarrying",
+            "64.8",
+            "",
+            "",
+            "",
+            "7,359",
+            "",
+            "",
+            "",
+            "7.6",
+            "",
+            "",
+            "",
+            "8,144",
+            "",
+            "",
+            ""
+          ],
+          [
+            "North",
+            "Western",
+            "Processing",
+            "62.5",
+            "",
+            "",
+            "",
+            "2,985",
+            "",
+            "",
+            "",
+            "75.3",
+            "",
+            "",
+            "",
+            "2,187",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Gampaha",
+            "District",
+            "Quarrying",
+            "49.6",
+            "",
+            "",
+            "",
+            "2,744",
+            "",
+            "",
+            "",
+            "59.0",
+            "",
+            "",
+            "",
+            "4,673",
+            "",
+            "",
+            ""
+          ],
+          [
+            "North",
+            "Central",
+            "Mining",
+            "1.5",
+            "",
+            "",
+            "",
+            "8,319",
+            "",
+            "",
+            "",
+            "76.5",
+            "",
+            "",
+            "",
+            "7,811",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 6,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.667,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.9,
+        "candidate_score": 0.87,
+        "table": [
+          [
+            "Region",
+            "Sector",
+            "2020-21 Production (000 tonnes)",
+            "2020-21 Value of sales ($ million)",
+            "2021-22 Production (000 tonnes)",
+            "2021-22 Value of sales ($ million)"
+          ],
+          [
+            "Uva Province",
+            "Mining",
+            "37.0",
+            "4,793",
+            "37.7",
+            "1,888"
+          ],
+          [
+            "Southern Province",
+            "Mining",
+            "44.0",
+            "2,021",
+            "71.8",
+            "6,565"
+          ],
+          [
+            "Western Province",
+            "Quarrying",
+            "64.8",
+            "7,359",
+            "7.6",
+            "8,144"
+          ],
+          [
+            "North Western",
+            "Processing",
+            "62.5",
+            "2,985",
+            "75.3",
+            "2,187"
+          ],
+          [
+            "Gampaha District",
+            "Quarrying",
+            "49.6",
+            "2,744",
+            "59.0",
+            "4,673"
+          ],
+          [
+            "North Central",
+            "Mining",
+            "1.5",
+            "8,319",
+            "76.5",
+            "7,811"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_grouped_measures_001_scan.jpg",
+    "ruled": false,
+    "severity": "light",
+    "overflowing_cells": 0,
+    "style": "grouped_measures"
+  },
+  {
+    "item_id": "scan_summary_002",
+    "ground_truth": [
+      [
+        "Indicator",
+        "Number",
+        "Percentage",
+        "Change"
+      ],
+      [
+        "North Central",
+        "4,853",
+        "28.8%",
+        "-13.7"
+      ],
+      [
+        "Base metals",
+        "4,041",
+        "8.1%",
+        "+16.8"
+      ],
+      [
+        "Sabaragamuwa",
+        "6,396",
+        "40.3%",
+        "-23.9"
+      ],
+      [
+        "Rubber exports",
+        "2,328",
+        "13.3%",
+        "+9.8"
+      ],
+      [
+        "Food and beverages",
+        "6,810",
+        "58.0%",
+        "-5.8"
+      ],
+      [
+        "Northern Province",
+        "3,902",
+        "39.2%",
+        "-1.2"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 5,
+        "empty_cell_ratio": 0.057,
+        "row_width_consistency": 0.943,
+        "numeric_body_ratio": 0.621,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.846,
+        "candidate_score": 0.816,
+        "table": [
+          [
+            "",
+            "Indicator",
+            "Number",
+            "Percentage",
+            "Change"
+          ],
+          [
+            "North",
+            "Central",
+            "4,853",
+            "28.8%",
+            "-13.7"
+          ],
+          [
+            "Base",
+            "metals",
+            "4,041",
+            "8.1%",
+            "+16.8"
+          ],
+          [
+            "Sabaragamuwa",
+            "",
+            "6,396",
+            "40.3%",
+            "-23.9"
+          ],
+          [
+            "Rubber",
+            "exports",
+            "2,328",
+            "13.3%",
+            "+9.8"
+          ],
+          [
+            "Food",
+            "and beverages",
+            "6,810",
+            "58.0%",
+            "-5.8"
+          ],
+          [
+            "Northern",
+            "Province",
+            "3,902",
+            "39.2%",
+            "-1.2"
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 4,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.75,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.925,
+        "candidate_score": 0.895,
+        "table": [
+          [
+            "Indicator",
+            "Number",
+            "Percentage",
+            "Change"
+          ],
+          [
+            "North Central",
+            "4,853",
+            "28.8%",
+            "-13.7"
+          ],
+          [
+            "Base metals",
+            "4,041",
+            "8.1%",
+            "+16.8"
+          ],
+          [
+            "Sabaragamuwa",
+            "6,396",
+            "40.3%",
+            "-23.9"
+          ],
+          [
+            "Rubber exports",
+            "2,328",
+            "13.3%",
+            "+9.8"
+          ],
+          [
+            "Food and beverages",
+            "6,810",
+            "58.0%",
+            "-5.8"
+          ],
+          [
+            "Northern Province",
+            "3,902",
+            "39.2%",
+            "-1.2"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_summary_002_scan.jpg",
+    "ruled": true,
+    "severity": "light",
+    "overflowing_cells": 0,
+    "style": "summary"
+  },
+  {
+    "item_id": "scan_year_series_003",
+    "ground_truth": [
+      [
+        "Category",
+        "2021-22",
+        "2022-23",
+        "2023-24",
+        "2024-25"
+      ],
+      [
+        "Coconut products",
+        "7,504",
+        "669",
+        "2,894",
+        "1,171"
+      ],
+      [
+        "Tea exports",
+        "8,484",
+        "2,668",
+        "8,850",
+        "2,665"
+      ],
+      [
+        "Machinery",
+        "2,586",
+        "6,623",
+        "6,164",
+        "4,572"
+      ],
+      [
+        "Base metals",
+        "7,596",
+        "5,692",
+        "2,256",
+        "3,341"
+      ],
+      [
+        "Plastic articles",
+        "379",
+        "3,578",
+        "8,095",
+        "4,455"
+      ],
+      [
+        "Chemical products",
+        "2,167",
+        "2,920",
+        "4,865",
+        "6,957"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 7,
+        "empty_cell_ratio": 0.184,
+        "row_width_consistency": 0.952,
+        "numeric_body_ratio": 0.686,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.832,
+        "candidate_score": 0.802,
+        "table": [
+          [
+            "",
+            "Category",
+            "",
+            "2021-22",
+            "2022-23",
+            "2023-24",
+            "2024-25"
+          ],
+          [
+            "Coconut",
+            "",
+            "products",
+            "7,504",
+            "669",
+            "2,894",
+            "1,171"
+          ],
+          [
+            "Tea",
+            "exports",
+            "",
+            "8,484",
+            "2,668",
+            "8,850",
+            "2,665"
+          ],
+          [
+            "Machinery",
+            "",
+            "",
+            "2,586",
+            "6,623",
+            "6,164",
+            "4,572"
+          ],
+          [
+            "Base",
+            "metals",
+            "",
+            "7,596",
+            "5,692",
+            "2,256",
+            "3,341"
+          ],
+          [
+            "Plastic",
+            "articles",
+            "",
+            "379",
+            "3,578",
+            "8,095",
+            "4,455"
+          ],
+          [
+            "Chemical",
+            "",
+            "products",
+            "2,167",
+            "2,920",
+            "4,865",
+            "6,957"
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 5,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.8,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.94,
+        "candidate_score": 0.91,
+        "table": [
+          [
+            "Category",
+            "2021-22",
+            "2022-23",
+            "2023-24",
+            "2024-25"
+          ],
+          [
+            "Coconut products",
+            "7,504",
+            "669",
+            "2,894",
+            "1,171"
+          ],
+          [
+            "Tea exports",
+            "8,484",
+            "2,668",
+            "8,850",
+            "2,665"
+          ],
+          [
+            "Machinery",
+            "2,586",
+            "6,623",
+            "6,164",
+            "4,572"
+          ],
+          [
+            "Base metals",
+            "7,596",
+            "5,692",
+            "2,256",
+            "3,341"
+          ],
+          [
+            "Plastic articles",
+            "379",
+            "3,578",
+            "8,095",
+            "4,455"
+          ],
+          [
+            "Chemical products",
+            "2,167",
+            "2,920",
+            "4,865",
+            "6,957"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_year_series_003_scan.jpg",
+    "ruled": false,
+    "severity": "moderate",
+    "overflowing_cells": 0,
+    "style": "year_series"
+  },
+  {
+    "item_id": "scan_grouped_measures_004",
+    "ground_truth": [
+      [
+        "Region",
+        "Sector",
+        "2021-22 Production (000 tonnes)",
+        "2021-22 Value of sales ($ million)",
+        "2022-23 Production (000 tonnes)",
+        "2022-23 Value of sales ($ million)"
+      ],
+      [
+        "North Western",
+        "Mining",
+        "75.7",
+        "1,202",
+        "12.0",
+        "6,680"
+      ],
+      [
+        "Central Province",
+        "Processing",
+        "2.9",
+        "5,592",
+        "24.5",
+        "7,875"
+      ],
+      [
+        "Galle District",
+        "Processing",
+        "73.6",
+        "8,939",
+        "31.8",
+        "1,533"
+      ],
+      [
+        "Northern Province",
+        "Processing",
+        "12.0",
+        "3,286",
+        "62.6",
+        "2,253"
+      ],
+      [
+        "Western Province",
+        "Mining",
+        "68.3",
+        "8,029",
+        "8.2",
+        "6,702"
+      ],
+      [
+        "Gampaha District",
+        "Processing",
+        "50.3",
+        "2,954",
+        "62.7",
+        "7,366"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 11,
+        "columns": 20,
+        "empty_cell_ratio": 0.7,
+        "row_width_consistency": 0.353,
+        "numeric_body_ratio": 0.531,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.39,
+        "candidate_score": 0.23,
+        "table": [
+          [
+            "",
+            "",
+            "",
+            "2021-22",
+            "Production",
+            "(000",
+            "tonnes)",
+            "2021-22",
+            "Value",
+            "of sales",
+            "($ million)",
+            "2022-23",
+            "Production",
+            "(000",
+            "tonnes)",
+            "2022-23",
+            "Value",
+            "of sales",
+            "($ million)",
+            "7"
+          ],
+          [
+            "",
+            "Region",
+            "Sector",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "~",
+            "",
+            "",
+            "75.7",
+            "",
+            "",
+            "",
+            "1,202",
+            "",
+            "",
+            "",
+            "12.0",
+            "",
+            "",
+            "",
+            "6,680",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "North",
+            "Western",
+            "Mining",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "~",
+            "Province",
+            "Processing",
+            "2.9",
+            "",
+            "",
+            "",
+            "5,592",
+            "",
+            "",
+            "",
+            "24.5",
+            "",
+            "",
+            "",
+            "7,875",
+            "",
+            "",
+            "",
+            "7"
+          ],
+          [
+            "Central",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Galle",
+            "District",
+            "Processing",
+            "73.6",
+            "",
+            "",
+            "",
+            "8,939",
+            "",
+            "",
+            "",
+            "31.8",
+            "",
+            "",
+            "",
+            "1,533",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "~ Northern",
+            "Province",
+            "\u2018Processing",
+            "12.0",
+            "",
+            "",
+            "",
+            "3,286",
+            "",
+            "",
+            "",
+            "62.6",
+            "",
+            "",
+            "",
+            "2,253",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "~ Western",
+            "Province",
+            "Mining",
+            "68.3",
+            "",
+            "",
+            "",
+            "8,029",
+            "",
+            "",
+            "",
+            "8.2",
+            "",
+            "",
+            "",
+            "6,702",
+            "",
+            "",
+            "",
+            "7"
+          ],
+          [
+            "~",
+            "",
+            "",
+            "50.3",
+            "",
+            "",
+            "",
+            "2,954",
+            "",
+            "",
+            "",
+            "62.7",
+            "",
+            "",
+            "",
+            "7,366",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Gampaha",
+            "District",
+            "Processing",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 7,
+        "empty_cell_ratio": 0.02,
+        "row_width_consistency": 0.98,
+        "numeric_body_ratio": 0.683,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.891,
+        "candidate_score": 0.861,
+        "table": [
+          [
+            "Region",
+            "Sector",
+            "2021-22 Production (000 tonnes)",
+            "2021-22 Value of sales ($ million)",
+            "2022-23 Production (000 tonnes)",
+            "2022-23 Value of sales ($ million)",
+            "-"
+          ],
+          [
+            "~ North Western",
+            "Mining",
+            "75.7",
+            "1,202",
+            "12.0",
+            "6,680",
+            "7"
+          ],
+          [
+            "~ Central Province",
+            "Processing",
+            "2.9",
+            "5,592",
+            "24.5",
+            "7,875",
+            "7"
+          ],
+          [
+            "~ Galle District",
+            "Processing",
+            "73.6",
+            "8,939",
+            "31.8",
+            "1,533",
+            "7"
+          ],
+          [
+            "~ Northern Province \u2018Processing",
+            "12.0",
+            "3,286",
+            "62.6",
+            "2,253",
+            "i",
+            ""
+          ],
+          [
+            "~ Western Province",
+            "Mining",
+            "68.3",
+            "8,029",
+            "8.2",
+            "6,702",
+            "i"
+          ],
+          [
+            "~ Gampaha District",
+            "Processing",
+            "50.3",
+            "2,954",
+            "62.7",
+            "7,366",
+            "7"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_grouped_measures_004_scan.jpg",
+    "ruled": true,
+    "severity": "moderate",
+    "overflowing_cells": 0,
+    "style": "grouped_measures"
+  },
+  {
+    "item_id": "scan_summary_005",
+    "ground_truth": [
+      [
+        "Indicator",
+        "Number",
+        "Percentage",
+        "Change"
+      ],
+      [
+        "Central Province",
+        "4,654",
+        "52.0%",
+        "-15.3"
+      ],
+      [
+        "Base metals",
+        "6,133",
+        "48.4%",
+        "+19.7"
+      ],
+      [
+        "North Central",
+        "6,376",
+        "48.0%",
+        "-15.4"
+      ],
+      [
+        "Jaffna District",
+        "8,354",
+        "1.9%",
+        "+18.1"
+      ],
+      [
+        "Machinery",
+        "7,626",
+        "40.9%",
+        "-19.7"
+      ],
+      [
+        "Gems and jewellery",
+        "5,227",
+        "28.6%",
+        "+9.2"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 5,
+        "empty_cell_ratio": 0.057,
+        "row_width_consistency": 0.943,
+        "numeric_body_ratio": 0.621,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.846,
+        "candidate_score": 0.816,
+        "table": [
+          [
+            "",
+            "Indicator",
+            "Number",
+            "Percentage",
+            "Change"
+          ],
+          [
+            "Central",
+            "Province",
+            "4,654",
+            "52.0%",
+            "-15.3"
+          ],
+          [
+            "Base",
+            "metals",
+            "6,133",
+            "48.4%",
+            "+19.7"
+          ],
+          [
+            "North",
+            "Central",
+            "6,376",
+            "48.0%",
+            "-15.4"
+          ],
+          [
+            "Jaffna",
+            "District",
+            "8,354",
+            "1.9%",
+            "+18.1"
+          ],
+          [
+            "Machinery",
+            "",
+            "7,626",
+            "40.9%",
+            "-19.7"
+          ],
+          [
+            "Gems",
+            "and jewellery",
+            "5,227",
+            "28.6%",
+            "+9.2"
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 4,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.75,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.925,
+        "candidate_score": 0.895,
+        "table": [
+          [
+            "Indicator",
+            "Number",
+            "Percentage",
+            "Change"
+          ],
+          [
+            "Central Province",
+            "4,654",
+            "52.0%",
+            "-15.3"
+          ],
+          [
+            "Base metals",
+            "6,133",
+            "48.4%",
+            "+19.7"
+          ],
+          [
+            "North Central",
+            "6,376",
+            "48.0%",
+            "-15.4"
+          ],
+          [
+            "Jaffna District",
+            "8,354",
+            "1.9%",
+            "+18.1"
+          ],
+          [
+            "Machinery",
+            "7,626",
+            "40.9%",
+            "-19.7"
+          ],
+          [
+            "Gems and jewellery",
+            "5,227",
+            "28.6%",
+            "+9.2"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_summary_005_scan.jpg",
+    "ruled": false,
+    "severity": "moderate",
+    "overflowing_cells": 0,
+    "style": "summary"
+  },
+  {
+    "item_id": "scan_year_series_006",
+    "ground_truth": [
+      [
+        "Category",
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2023-24"
+      ],
+      [
+        "Chemical products",
+        "3,943",
+        "6,991",
+        "4,919",
+        "7,645"
+      ],
+      [
+        "Rubber exports",
+        "4,276",
+        "3,594",
+        "659",
+        "3,238"
+      ],
+      [
+        "Coconut products",
+        "6,032",
+        "7,553",
+        "8,637",
+        "5,363"
+      ],
+      [
+        "Machinery",
+        "5,460",
+        "7,126",
+        "2,164",
+        "8,672"
+      ],
+      [
+        "Petroleum products",
+        "3,343",
+        "1,889",
+        "312",
+        "1,226"
+      ],
+      [
+        "Gems and jewellery",
+        "5,221",
+        "2,928",
+        "1,564",
+        "3,003"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 7,
+        "empty_cell_ratio": 0.163,
+        "row_width_consistency": 0.837,
+        "numeric_body_ratio": 0.667,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.786,
+        "candidate_score": 0.756,
+        "table": [
+          [
+            "",
+            "Category",
+            "",
+            "2020-21",
+            "2021-22",
+            "2022-23",
+            "2023-24"
+          ],
+          [
+            "Chemical",
+            "",
+            "products",
+            "3,943",
+            "6,991",
+            "4,919",
+            "7,645"
+          ],
+          [
+            "Rubber",
+            "exports",
+            "",
+            "4,276",
+            "3,594",
+            "659",
+            "3,238"
+          ],
+          [
+            "Coconut",
+            "",
+            "products",
+            "6,032",
+            "7,553",
+            "8,637",
+            "5,363"
+          ],
+          [
+            "Machinery",
+            "",
+            "",
+            "5,460",
+            "7,126",
+            "2,164",
+            "8,672"
+          ],
+          [
+            "Petroleum",
+            "",
+            "products",
+            "3,343",
+            "1,889",
+            "312",
+            "1,226"
+          ],
+          [
+            "Gems",
+            "and",
+            "jewellery",
+            "5,221",
+            "2,928",
+            "1,564",
+            "3,003"
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 5,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.8,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.94,
+        "candidate_score": 0.91,
+        "table": [
+          [
+            "Category",
+            "2020-21",
+            "2021-22",
+            "2022-23",
+            "2023-24"
+          ],
+          [
+            "Chemical products",
+            "3,943",
+            "6,991",
+            "4,919",
+            "7,645"
+          ],
+          [
+            "Rubber exports",
+            "4,276",
+            "3,594",
+            "659",
+            "3,238"
+          ],
+          [
+            "Coconut products",
+            "6,032",
+            "7,553",
+            "8,637",
+            "5,363"
+          ],
+          [
+            "Machinery",
+            "5,460",
+            "7,126",
+            "2,164",
+            "8,672"
+          ],
+          [
+            "Petroleum products",
+            "3,343",
+            "1,889",
+            "312",
+            "1,226"
+          ],
+          [
+            "Gems and jewellery",
+            "5,221",
+            "2,928",
+            "1,564",
+            "3,003"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_year_series_006_scan.jpg",
+    "ruled": true,
+    "severity": "heavy",
+    "overflowing_cells": 0,
+    "style": "year_series"
+  },
+  {
+    "item_id": "scan_grouped_measures_007",
+    "ground_truth": [
+      [
+        "Region",
+        "Sector",
+        "2020-21 Production (000 tonnes)",
+        "2020-21 Value of sales ($ million)",
+        "2021-22 Production (000 tonnes)",
+        "2021-22 Value of sales ($ million)"
+      ],
+      [
+        "Colombo District",
+        "Mining",
+        "55.7",
+        "7,914",
+        "58.3",
+        "258"
+      ],
+      [
+        "Kandy District",
+        "Quarrying",
+        "17.3",
+        "6,023",
+        "92.9",
+        "2,645"
+      ],
+      [
+        "Western Province",
+        "Processing",
+        "16.1",
+        "3,890",
+        "78.3",
+        "3,553"
+      ],
+      [
+        "Southern Province",
+        "Quarrying",
+        "26.6",
+        "6,764",
+        "16.6",
+        "3,391"
+      ],
+      [
+        "Eastern Province",
+        "Quarrying",
+        "57.0",
+        "7,603",
+        "95.9",
+        "689"
+      ],
+      [
+        "Uva Province",
+        "Mining",
+        "28.8",
+        "3,175",
+        "68.6",
+        "4,664"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 12,
+        "columns": 19,
+        "empty_cell_ratio": 0.737,
+        "row_width_consistency": 0.625,
+        "numeric_body_ratio": 0.462,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.467,
+        "candidate_score": 0.307,
+        "table": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "2021-22",
+            "Production",
+            "(000",
+            "tonnes)",
+            "2021-22",
+            "Value",
+            "of sales",
+            "($ million)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "2020-21",
+            "Production",
+            "(000",
+            "tonnes)",
+            "2020-21",
+            "Value",
+            "of sales",
+            "($ million)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Region",
+            "Sector",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "58.3",
+            "",
+            "",
+            "",
+            "258",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Colombo",
+            "District",
+            "Mining",
+            "55.7",
+            "",
+            "",
+            "",
+            "7,914",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "2,645",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "6,023",
+            "",
+            "",
+            "",
+            "92.9",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Kandy",
+            "District",
+            "Quarrying",
+            "17.3",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "78.3",
+            "",
+            "",
+            "",
+            "3,553",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Western",
+            "Province",
+            "Processing",
+            "16.1",
+            "",
+            "",
+            "",
+            "3,890",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "3,391",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "6,764",
+            "",
+            "",
+            "",
+            "16.6",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Southern",
+            "Province",
+            "Quarrying",
+            "26.6",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "95.9",
+            "",
+            "",
+            "",
+            "689",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Eastern",
+            "Province",
+            "Quarrying",
+            "57.0",
+            "",
+            "",
+            "",
+            "7,603",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "4,664",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "3,175",
+            "",
+            "",
+            "",
+            "68.6",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Uva",
+            "Province",
+            "Mining",
+            "28.8",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 6,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.667,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.9,
+        "candidate_score": 0.87,
+        "table": [
+          [
+            "Region",
+            "Sector",
+            "2020-21 Production (000 tonnes)",
+            "2020-21 Value of sales ($ million)",
+            "2021-22 Production (000 tonnes)",
+            "2021-22 Value of sales ($ million)"
+          ],
+          [
+            "Colombo District",
+            "Mining",
+            "55.7",
+            "7,914",
+            "58.3",
+            "258"
+          ],
+          [
+            "Kandy District",
+            "Quarrying",
+            "17.3",
+            "6,023",
+            "92.9",
+            "2,645"
+          ],
+          [
+            "Western Province",
+            "Processing",
+            "16.1",
+            "3,890",
+            "78.3",
+            "3,553"
+          ],
+          [
+            "Southern Province",
+            "Quarrying",
+            "26.6",
+            "6,764",
+            "16.6",
+            "3,391"
+          ],
+          [
+            "Eastern Province",
+            "Quarrying",
+            "57.0",
+            "7,603",
+            "95.9",
+            "689"
+          ],
+          [
+            "Uva Province",
+            "Mining",
+            "28.8",
+            "3,175",
+            "68.6",
+            "4,664"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_grouped_measures_007_scan.jpg",
+    "ruled": false,
+    "severity": "heavy",
+    "overflowing_cells": 0,
+    "style": "grouped_measures"
+  },
+  {
+    "item_id": "scan_summary_008",
+    "ground_truth": [
+      [
+        "Indicator",
+        "Number",
+        "Percentage",
+        "Change"
+      ],
+      [
+        "Sabaragamuwa",
+        "5,108",
+        "7.3%",
+        "+12.1"
+      ],
+      [
+        "Colombo District",
+        "6,900",
+        "44.2%",
+        "-5.2"
+      ],
+      [
+        "Coconut products",
+        "7,760",
+        "11.6%",
+        "+9.3"
+      ],
+      [
+        "Base metals",
+        "2,307",
+        "27.5%",
+        "-2.2"
+      ],
+      [
+        "Plastic articles",
+        "7,376",
+        "41.7%",
+        "+2.8"
+      ],
+      [
+        "North Western",
+        "4,152",
+        "8.4%",
+        "-7.2"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 5,
+        "empty_cell_ratio": 0.057,
+        "row_width_consistency": 0.943,
+        "numeric_body_ratio": 0.621,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.846,
+        "candidate_score": 0.816,
+        "table": [
+          [
+            "",
+            "Indicator",
+            "Number",
+            "Percentage",
+            "Change"
+          ],
+          [
+            "Sabaragamuwa",
+            "",
+            "5,108",
+            "7.3%",
+            "+12.1"
+          ],
+          [
+            "Colombo",
+            "District",
+            "6,900",
+            "44.2%",
+            "-5.2"
+          ],
+          [
+            "Coconut",
+            "products",
+            "7,760",
+            "11.6%",
+            "+9,3"
+          ],
+          [
+            "Base",
+            "metals",
+            "2,307",
+            "27.5%",
+            "-2.2"
+          ],
+          [
+            "Plastic",
+            "articles",
+            "7,376",
+            "41.7%",
+            "+2.8"
+          ],
+          [
+            "North",
+            "Western",
+            "4,152",
+            "8.4%",
+            "-7.2"
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 4,
+        "empty_cell_ratio": 0.107,
+        "row_width_consistency": 0.893,
+        "numeric_body_ratio": 0.714,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.839,
+        "candidate_score": 0.809,
+        "table": [
+          [
+            "Indicator",
+            "Number",
+            "Percentage",
+            "Change"
+          ],
+          [
+            "Sabaragamuwa 5,108",
+            "7.3%",
+            "+12.1",
+            ""
+          ],
+          [
+            "Colombo District 6,900",
+            "44.2%",
+            "-5.2",
+            ""
+          ],
+          [
+            "Coconut products 7,760",
+            "11.6%",
+            "+9,3",
+            ""
+          ],
+          [
+            "Base metals",
+            "2,307",
+            "27.5%",
+            "-2.2"
+          ],
+          [
+            "Plastic articles",
+            "7,376",
+            "41.7%",
+            "+2.8"
+          ],
+          [
+            "North Western",
+            "4,152",
+            "8.4%",
+            "-7.2"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_summary_008_scan.jpg",
+    "ruled": true,
+    "severity": "heavy",
+    "overflowing_cells": 0,
+    "style": "summary"
+  },
+  {
+    "item_id": "scan_year_series_009",
+    "ground_truth": [
+      [
+        "Category",
+        "2021-22",
+        "2022-23",
+        "2023-24",
+        "2024-25"
+      ],
+      [
+        "Textiles and garments",
+        "5,130",
+        "1,250",
+        "5,222",
+        "6,084"
+      ],
+      [
+        "Gems and jewellery",
+        "501",
+        "7,303",
+        "3,321",
+        "7,421"
+      ],
+      [
+        "Transport equipment",
+        "8,695",
+        "7,106",
+        "3,239",
+        "1,497"
+      ],
+      [
+        "Coconut products",
+        "3,790",
+        "8,248",
+        "3,303",
+        "3,657"
+      ],
+      [
+        "Plastic articles",
+        "3,412",
+        "5,508",
+        "1,240",
+        "2,740"
+      ],
+      [
+        "Food and beverages",
+        "5,627",
+        "8,273",
+        "8,927",
+        "2,030"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 7,
+        "empty_cell_ratio": 0.102,
+        "row_width_consistency": 0.898,
+        "numeric_body_ratio": 0.615,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.813,
+        "candidate_score": 0.783,
+        "table": [
+          [
+            "",
+            "Category",
+            "",
+            "2021-22",
+            "2022-23",
+            "2023-24",
+            "2024-25"
+          ],
+          [
+            "Textiles",
+            "and",
+            "garments",
+            "5,130",
+            "1,250",
+            "5,222",
+            "6,084"
+          ],
+          [
+            "Gems",
+            "and",
+            "jewellery",
+            "501",
+            "7,303",
+            "3,321",
+            "7,421"
+          ],
+          [
+            "Transport",
+            "",
+            "equipment",
+            "8,695",
+            "7,106",
+            "3,239",
+            "1,497"
+          ],
+          [
+            "Coconut",
+            "",
+            "products",
+            "3,790",
+            "8,248",
+            "3,303",
+            "3,657"
+          ],
+          [
+            "Plastic",
+            "articles",
+            "",
+            "3,412",
+            "5,508",
+            "1,240",
+            "2,740"
+          ],
+          [
+            "Food",
+            "and",
+            "beverages",
+            "5,627",
+            "8,273",
+            "8,927",
+            "2,030"
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 5,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.8,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.94,
+        "candidate_score": 0.91,
+        "table": [
+          [
+            "Category",
+            "2021-22",
+            "2022-23",
+            "2023-24",
+            "2024-25"
+          ],
+          [
+            "Textiles and garments",
+            "5,130",
+            "1,250",
+            "5,222",
+            "6,084"
+          ],
+          [
+            "Gems and jewellery",
+            "501",
+            "7,303",
+            "3,321",
+            "7,421"
+          ],
+          [
+            "Transport equipment",
+            "8,695",
+            "7,106",
+            "3,239",
+            "1,497"
+          ],
+          [
+            "Coconut products",
+            "3,790",
+            "8,248",
+            "3,303",
+            "3,657"
+          ],
+          [
+            "Plastic articles",
+            "3,412",
+            "5,508",
+            "1,240",
+            "2,740"
+          ],
+          [
+            "Food and beverages",
+            "5,627",
+            "8,273",
+            "8,927",
+            "2,030"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_year_series_009_scan.jpg",
+    "ruled": false,
+    "severity": "light",
+    "overflowing_cells": 0,
+    "style": "year_series"
+  },
+  {
+    "item_id": "scan_grouped_measures_010",
+    "ground_truth": [
+      [
+        "Region",
+        "Sector",
+        "2022-23 Production (000 tonnes)",
+        "2022-23 Value of sales ($ million)",
+        "2023-24 Production (000 tonnes)",
+        "2023-24 Value of sales ($ million)"
+      ],
+      [
+        "North Western",
+        "Processing",
+        "88.9",
+        "5,878",
+        "62.4",
+        "8,701"
+      ],
+      [
+        "Matara District",
+        "Processing",
+        "30.6",
+        "3,947",
+        "38.7",
+        "5,094"
+      ],
+      [
+        "Eastern Province",
+        "Processing",
+        "82.6",
+        "4,793",
+        "32.5",
+        "782"
+      ],
+      [
+        "Western Province",
+        "Quarrying",
+        "56.2",
+        "8,475",
+        "54.8",
+        "7,355"
+      ],
+      [
+        "Northern Province",
+        "Quarrying",
+        "28.4",
+        "3,450",
+        "78.8",
+        "6,194"
+      ],
+      [
+        "Uva Province",
+        "Mining",
+        "25.0",
+        "3,903",
+        "55.1",
+        "3,373"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 19,
+        "empty_cell_ratio": 0.549,
+        "row_width_consistency": 0.476,
+        "numeric_body_ratio": 0.571,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.497,
+        "candidate_score": 0.417,
+        "table": [
+          [
+            "",
+            "Region",
+            "Sector",
+            "2022-23",
+            "Production",
+            "(000",
+            "tonnes)",
+            "2022-23",
+            "Value",
+            "of sales",
+            "($ million)",
+            "2023-24",
+            "Production",
+            "(000",
+            "tonnes)",
+            "2023-24",
+            "Value",
+            "of sales",
+            "($ million)"
+          ],
+          [
+            "North",
+            "Western",
+            "Processing",
+            "88.9",
+            "",
+            "",
+            "",
+            "5,878",
+            "",
+            "",
+            "",
+            "62.4",
+            "",
+            "",
+            "",
+            "8,701",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Matara",
+            "District",
+            "Processing",
+            "30.6",
+            "",
+            "",
+            "",
+            "3,947",
+            "",
+            "",
+            "",
+            "38.7",
+            "",
+            "",
+            "",
+            "5,094",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Eastern",
+            "Province",
+            "Processing",
+            "82.6",
+            "",
+            "",
+            "",
+            "4,793",
+            "",
+            "",
+            "",
+            "32.5",
+            "",
+            "",
+            "",
+            "782",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Western",
+            "Province",
+            "Quarrying",
+            "56.2",
+            "",
+            "",
+            "",
+            "8,475",
+            "",
+            "",
+            "",
+            "54.8",
+            "",
+            "",
+            "",
+            "7,355",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Northern",
+            "Province",
+            "Quarrying",
+            "28.4",
+            "",
+            "",
+            "",
+            "3,450",
+            "",
+            "",
+            "",
+            "78.8",
+            "",
+            "",
+            "",
+            "6,194",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Uva",
+            "Province",
+            "Mining",
+            "25.0",
+            "",
+            "",
+            "",
+            "3,903",
+            "",
+            "",
+            "",
+            "55.1",
+            "",
+            "",
+            "",
+            "3,373",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 6,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.667,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.9,
+        "candidate_score": 0.87,
+        "table": [
+          [
+            "Region",
+            "Sector",
+            "2022-23 Production (000 tonnes)",
+            "2022-23 Value of sales ($ million)",
+            "2023-24 Production (000 tonnes)",
+            "2023-24 Value of sales ($ million)"
+          ],
+          [
+            "North Western",
+            "Processing",
+            "88.9",
+            "5,878",
+            "62.4",
+            "8,701"
+          ],
+          [
+            "Matara District",
+            "Processing",
+            "30.6",
+            "3,947",
+            "38.7",
+            "5,094"
+          ],
+          [
+            "Eastern Province",
+            "Processing",
+            "82.6",
+            "4,793",
+            "32.5",
+            "782"
+          ],
+          [
+            "Western Province",
+            "Quarrying",
+            "56.2",
+            "8,475",
+            "54.8",
+            "7,355"
+          ],
+          [
+            "Northern Province",
+            "Quarrying",
+            "28.4",
+            "3,450",
+            "78.8",
+            "6,194"
+          ],
+          [
+            "Uva Province",
+            "Mining",
+            "25.0",
+            "3,903",
+            "55.1",
+            "3,373"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_grouped_measures_010_scan.jpg",
+    "ruled": true,
+    "severity": "light",
+    "overflowing_cells": 0,
+    "style": "grouped_measures"
+  },
+  {
+    "item_id": "scan_summary_011",
+    "ground_truth": [
+      [
+        "Indicator",
+        "Number",
+        "Percentage",
+        "Change"
+      ],
+      [
+        "Textiles and garments",
+        "1,882",
+        "29.0%",
+        "-24.1"
+      ],
+      [
+        "North Western",
+        "4,826",
+        "7.2%",
+        "+7.0"
+      ],
+      [
+        "Plastic articles",
+        "5,046",
+        "14.4%",
+        "+10.1"
+      ],
+      [
+        "Colombo District",
+        "753",
+        "0.7%",
+        "-6.4"
+      ],
+      [
+        "North Central",
+        "4,167",
+        "42.8%",
+        "-17.9"
+      ],
+      [
+        "Western Province",
+        "3,193",
+        "55.8%",
+        "+18.7"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 6,
+        "empty_cell_ratio": 0.167,
+        "row_width_consistency": 0.833,
+        "numeric_body_ratio": 0.581,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.758,
+        "candidate_score": 0.728,
+        "table": [
+          [
+            "",
+            "Indicator",
+            "",
+            "Number",
+            "Percentage",
+            "Change"
+          ],
+          [
+            "Textiles",
+            "and",
+            "garments",
+            "1,882",
+            "29.0%",
+            "-24,1"
+          ],
+          [
+            "North",
+            "Western",
+            "",
+            "4,826",
+            "7.2%",
+            "+7.0"
+          ],
+          [
+            "Plastic",
+            "articles",
+            "",
+            "5,046",
+            "14.4%",
+            "+10.1"
+          ],
+          [
+            "Colombo",
+            "",
+            "District",
+            "753",
+            "0.7%",
+            "-6.4"
+          ],
+          [
+            "North",
+            "Central",
+            "",
+            "4,167",
+            "42.8%",
+            "-17.9"
+          ],
+          [
+            "Western",
+            "Province",
+            "",
+            "3,193",
+            "55.8%",
+            "+18.7"
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 4,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.75,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.925,
+        "candidate_score": 0.895,
+        "table": [
+          [
+            "Indicator",
+            "Number",
+            "Percentage",
+            "Change"
+          ],
+          [
+            "Textiles and garments",
+            "1,882",
+            "29.0%",
+            "-24,1"
+          ],
+          [
+            "North Western",
+            "4,826",
+            "7.2%",
+            "+7.0"
+          ],
+          [
+            "Plastic articles",
+            "5,046",
+            "14.4%",
+            "+10.1"
+          ],
+          [
+            "Colombo District",
+            "753",
+            "0.7%",
+            "-6.4"
+          ],
+          [
+            "North Central",
+            "4,167",
+            "42.8%",
+            "-17.9"
+          ],
+          [
+            "Western Province",
+            "3,193",
+            "55.8%",
+            "+18.7"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_summary_011_scan.jpg",
+    "ruled": false,
+    "severity": "light",
+    "overflowing_cells": 0,
+    "style": "summary"
+  },
+  {
+    "item_id": "scan_year_series_012",
+    "ground_truth": [
+      [
+        "Category",
+        "2021-22",
+        "2022-23",
+        "2023-24",
+        "2024-25"
+      ],
+      [
+        "Food and beverages",
+        "3,430",
+        "8,625",
+        "4,477",
+        "332"
+      ],
+      [
+        "Base metals",
+        "6,640",
+        "782",
+        "7,077",
+        "3,932"
+      ],
+      [
+        "Tea exports",
+        "3,549",
+        "2,130",
+        "3,701",
+        "6,918"
+      ],
+      [
+        "Coconut products",
+        "6,003",
+        "3,357",
+        "7,218",
+        "2,745"
+      ],
+      [
+        "Chemical products",
+        "6,302",
+        "1,621",
+        "901",
+        "8,501"
+      ],
+      [
+        "Petroleum products",
+        "7,149",
+        "1,561",
+        "5,973",
+        "3,256"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 7,
+        "empty_cell_ratio": 0.143,
+        "row_width_consistency": 0.857,
+        "numeric_body_ratio": 0.649,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.795,
+        "candidate_score": 0.765,
+        "table": [
+          [
+            "",
+            "Category",
+            "",
+            "2021-22",
+            "2022-23",
+            "2023-24",
+            "2024-25"
+          ],
+          [
+            "Food",
+            "and",
+            "beverages",
+            "3,430",
+            "8,625",
+            "4,477",
+            "332"
+          ],
+          [
+            "Base",
+            "metals",
+            "",
+            "6,640",
+            "782",
+            "7,077",
+            "3,932"
+          ],
+          [
+            "Tea",
+            "exports",
+            "",
+            "3,549",
+            "2,130",
+            "3,701",
+            "6,918"
+          ],
+          [
+            "Coconut",
+            "",
+            "products",
+            "6,003",
+            "3,357",
+            "7,218",
+            "2,745"
+          ],
+          [
+            "Chemical",
+            "",
+            "products",
+            "6,302",
+            "1,621",
+            "901",
+            "8,501"
+          ],
+          [
+            "Petroleum",
+            "",
+            "products",
+            "7,149",
+            "1,561",
+            "5,973",
+            "3,256"
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 5,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.8,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.94,
+        "candidate_score": 0.91,
+        "table": [
+          [
+            "Category",
+            "2021-22",
+            "2022-23",
+            "2023-24",
+            "2024-25"
+          ],
+          [
+            "Food and beverages",
+            "3,430",
+            "8,625",
+            "4,477",
+            "332"
+          ],
+          [
+            "Base metals",
+            "6,640",
+            "782",
+            "7,077",
+            "3,932"
+          ],
+          [
+            "Tea exports",
+            "3,549",
+            "2,130",
+            "3,701",
+            "6,918"
+          ],
+          [
+            "Coconut products",
+            "6,003",
+            "3,357",
+            "7,218",
+            "2,745"
+          ],
+          [
+            "Chemical products",
+            "6,302",
+            "1,621",
+            "901",
+            "8,501"
+          ],
+          [
+            "Petroleum products",
+            "7,149",
+            "1,561",
+            "5,973",
+            "3,256"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_year_series_012_scan.jpg",
+    "ruled": true,
+    "severity": "moderate",
+    "overflowing_cells": 0,
+    "style": "year_series"
+  },
+  {
+    "item_id": "scan_grouped_measures_013",
+    "ground_truth": [
+      [
+        "Region",
+        "Sector",
+        "2020-21 Production (000 tonnes)",
+        "2020-21 Value of sales ($ million)",
+        "2021-22 Production (000 tonnes)",
+        "2021-22 Value of sales ($ million)"
+      ],
+      [
+        "Eastern Province",
+        "Mining",
+        "24.1",
+        "1,379",
+        "74.2",
+        "5,904"
+      ],
+      [
+        "Jaffna District",
+        "Mining",
+        "74.6",
+        "8,468",
+        "50.0",
+        "4,302"
+      ],
+      [
+        "Northern Province",
+        "Quarrying",
+        "52.8",
+        "1,060",
+        "83.2",
+        "7,198"
+      ],
+      [
+        "Western Province",
+        "Quarrying",
+        "19.0",
+        "3,320",
+        "59.4",
+        "1,615"
+      ],
+      [
+        "Colombo District",
+        "Mining",
+        "0.6",
+        "6,489",
+        "18.0",
+        "8,470"
+      ],
+      [
+        "Central Province",
+        "Quarrying",
+        "17.3",
+        "5,192",
+        "20.4",
+        "4,175"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 19,
+        "empty_cell_ratio": 0.549,
+        "row_width_consistency": 0.476,
+        "numeric_body_ratio": 0.571,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.497,
+        "candidate_score": 0.417,
+        "table": [
+          [
+            "",
+            "Region",
+            "Sector",
+            "2020-21",
+            "Production",
+            "(000",
+            "tonnes)",
+            "2020-21",
+            "Value",
+            "of sales",
+            "($ million)",
+            "2021-22",
+            "Production",
+            "(000",
+            "tonnes)",
+            "2021-22",
+            "Value",
+            "of sales",
+            "($ million)"
+          ],
+          [
+            "Eastern",
+            "Province",
+            "Mining",
+            "24.1",
+            "",
+            "",
+            "",
+            "1,379",
+            "",
+            "",
+            "",
+            "74.2",
+            "",
+            "",
+            "",
+            "5,904",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Jaffna",
+            "District",
+            "Mining",
+            "74.6",
+            "",
+            "",
+            "",
+            "8,468",
+            "",
+            "",
+            "",
+            "50.0",
+            "",
+            "",
+            "",
+            "4,302",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Northern",
+            "Province",
+            "Quarrying",
+            "52.8",
+            "",
+            "",
+            "",
+            "1,060",
+            "",
+            "",
+            "",
+            "83.2",
+            "",
+            "",
+            "",
+            "7,198",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Western",
+            "Province",
+            "Quarrying",
+            "19.0",
+            "",
+            "",
+            "",
+            "3,320",
+            "",
+            "",
+            "",
+            "59.4",
+            "",
+            "",
+            "",
+            "1,615",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Colombo",
+            "District",
+            "Mining",
+            "0.6",
+            "",
+            "",
+            "",
+            "6,489",
+            "",
+            "",
+            "",
+            "18.0",
+            "",
+            "",
+            "",
+            "8,470",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Central",
+            "Province",
+            "Quarrying",
+            "17.3",
+            "",
+            "",
+            "",
+            "5,192",
+            "",
+            "",
+            "",
+            "20.4",
+            "",
+            "",
+            "",
+            "4,175",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 6,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.667,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.9,
+        "candidate_score": 0.87,
+        "table": [
+          [
+            "Region",
+            "Sector",
+            "2020-21 Production (000 tonnes)",
+            "2020-21 Value of sales ($ million)",
+            "2021-22 Production (000 tonnes)",
+            "2021-22 Value of sales ($ million)"
+          ],
+          [
+            "Eastern Province",
+            "Mining",
+            "24.1",
+            "1,379",
+            "74.2",
+            "5,904"
+          ],
+          [
+            "Jaffna District",
+            "Mining",
+            "74.6",
+            "8,468",
+            "50.0",
+            "4,302"
+          ],
+          [
+            "Northern Province",
+            "Quarrying",
+            "52.8",
+            "1,060",
+            "83.2",
+            "7,198"
+          ],
+          [
+            "Western Province",
+            "Quarrying",
+            "19.0",
+            "3,320",
+            "59.4",
+            "1,615"
+          ],
+          [
+            "Colombo District",
+            "Mining",
+            "0.6",
+            "6,489",
+            "18.0",
+            "8,470"
+          ],
+          [
+            "Central Province",
+            "Quarrying",
+            "17.3",
+            "5,192",
+            "20.4",
+            "4,175"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_grouped_measures_013_scan.jpg",
+    "ruled": false,
+    "severity": "moderate",
+    "overflowing_cells": 0,
+    "style": "grouped_measures"
+  },
+  {
+    "item_id": "scan_summary_014",
+    "ground_truth": [
+      [
+        "Indicator",
+        "Number",
+        "Percentage",
+        "Change"
+      ],
+      [
+        "Transport equipment",
+        "7,305",
+        "34.5%",
+        "-2.2"
+      ],
+      [
+        "Food and beverages",
+        "712",
+        "59.6%",
+        "-24.8"
+      ],
+      [
+        "Colombo District",
+        "6,907",
+        "47.5%",
+        "+23.2"
+      ],
+      [
+        "Machinery",
+        "6,744",
+        "6.7%",
+        "-3.2"
+      ],
+      [
+        "Western Province",
+        "6,086",
+        "40.8%",
+        "+21.9"
+      ],
+      [
+        "North Central",
+        "8,611",
+        "58.2%",
+        "+21.3"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 5,
+        "empty_cell_ratio": 0.057,
+        "row_width_consistency": 0.943,
+        "numeric_body_ratio": 0.621,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.846,
+        "candidate_score": 0.816,
+        "table": [
+          [
+            "",
+            "Indicator",
+            "Number",
+            "Percentage",
+            "Change"
+          ],
+          [
+            "Transport",
+            "equipment",
+            "7,305",
+            "34.5%",
+            "-2.2"
+          ],
+          [
+            "Food",
+            "and beverages",
+            "712",
+            "59.6%",
+            "-24.8"
+          ],
+          [
+            "Colombo",
+            "District",
+            "6,907",
+            "47.5%",
+            "+23.2"
+          ],
+          [
+            "Machinery",
+            "",
+            "6,744",
+            "6.7%",
+            "-3.2"
+          ],
+          [
+            "Western",
+            "Province",
+            "6,086",
+            "40.8%",
+            "+21.9"
+          ],
+          [
+            "North",
+            "Central",
+            "8,611",
+            "58.2%",
+            "+21.3"
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 4,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.75,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.925,
+        "candidate_score": 0.895,
+        "table": [
+          [
+            "Indicator",
+            "Number",
+            "Percentage",
+            "Change"
+          ],
+          [
+            "Transport equipment",
+            "7,305",
+            "34.5%",
+            "-2.2"
+          ],
+          [
+            "Food and beverages",
+            "712",
+            "59.6%",
+            "-24.8"
+          ],
+          [
+            "Colombo District",
+            "6,907",
+            "47.5%",
+            "+23.2"
+          ],
+          [
+            "Machinery",
+            "6,744",
+            "6.7%",
+            "-3.2"
+          ],
+          [
+            "Western Province",
+            "6,086",
+            "40.8%",
+            "+21.9"
+          ],
+          [
+            "North Central",
+            "8,611",
+            "58.2%",
+            "+21.3"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_summary_014_scan.jpg",
+    "ruled": true,
+    "severity": "moderate",
+    "overflowing_cells": 0,
+    "style": "summary"
+  },
+  {
+    "item_id": "scan_year_series_015",
+    "ground_truth": [
+      [
+        "Category",
+        "2018-19",
+        "2019-20",
+        "2020-21",
+        "2021-22"
+      ],
+      [
+        "Machinery",
+        "8,507",
+        "7,556",
+        "634",
+        "8,433"
+      ],
+      [
+        "Petroleum products",
+        "3,973",
+        "8,383",
+        "8,938",
+        "4,330"
+      ],
+      [
+        "Tea exports",
+        "5,360",
+        "2,789",
+        "8,692",
+        "4,824"
+      ],
+      [
+        "Food and beverages",
+        "2,004",
+        "5,987",
+        "7,332",
+        "8,336"
+      ],
+      [
+        "Rubber exports",
+        "4,492",
+        "5,956",
+        "1,158",
+        "698"
+      ],
+      [
+        "Transport equipment",
+        "1,035",
+        "4,841",
+        "6,024",
+        "1,578"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 7,
+        "empty_cell_ratio": 0.163,
+        "row_width_consistency": 0.837,
+        "numeric_body_ratio": 0.667,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.786,
+        "candidate_score": 0.756,
+        "table": [
+          [
+            "",
+            "Category",
+            "",
+            "2018-19",
+            "2019-20",
+            "2020-21",
+            "2021-22"
+          ],
+          [
+            "Machinery",
+            "",
+            "",
+            "8,507",
+            "7,556",
+            "634",
+            "8,433"
+          ],
+          [
+            "Petroleum",
+            "",
+            "products",
+            "3,973",
+            "8,383",
+            "8,938",
+            "4,330"
+          ],
+          [
+            "Tea",
+            "exports",
+            "",
+            "5,360",
+            "2,789",
+            "8,692",
+            "4,824"
+          ],
+          [
+            "Food",
+            "and",
+            "beverages",
+            "2,004",
+            "5,987",
+            "7,332",
+            "8,336"
+          ],
+          [
+            "Rubber",
+            "exports",
+            "",
+            "4,492",
+            "5,956",
+            "1,158",
+            "698"
+          ],
+          [
+            "Transport",
+            "",
+            "equipment",
+            "1,035",
+            "4,841",
+            "6,024",
+            "1,578"
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 5,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.8,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.94,
+        "candidate_score": 0.91,
+        "table": [
+          [
+            "Category",
+            "2018-19",
+            "2019-20",
+            "2020-21",
+            "2021-22"
+          ],
+          [
+            "Machinery",
+            "8,507",
+            "7,556",
+            "634",
+            "8,433"
+          ],
+          [
+            "Petroleum products",
+            "3,973",
+            "8,383",
+            "8,938",
+            "4,330"
+          ],
+          [
+            "Tea exports",
+            "5,360",
+            "2,789",
+            "8,692",
+            "4,824"
+          ],
+          [
+            "Food and beverages",
+            "2,004",
+            "5,987",
+            "7,332",
+            "8,336"
+          ],
+          [
+            "Rubber exports",
+            "4,492",
+            "5,956",
+            "1,158",
+            "698"
+          ],
+          [
+            "Transport equipment",
+            "1,035",
+            "4,841",
+            "6,024",
+            "1,578"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_year_series_015_scan.jpg",
+    "ruled": false,
+    "severity": "heavy",
+    "overflowing_cells": 0,
+    "style": "year_series"
+  },
+  {
+    "item_id": "scan_grouped_measures_016",
+    "ground_truth": [
+      [
+        "Region",
+        "Sector",
+        "2022-23 Production (000 tonnes)",
+        "2022-23 Value of sales ($ million)",
+        "2023-24 Production (000 tonnes)",
+        "2023-24 Value of sales ($ million)"
+      ],
+      [
+        "Sabaragamuwa",
+        "Mining",
+        "94.9",
+        "6,342",
+        "10.9",
+        "7,633"
+      ],
+      [
+        "Kandy District",
+        "Processing",
+        "14.2",
+        "1,457",
+        "11.5",
+        "4,506"
+      ],
+      [
+        "Central Province",
+        "Quarrying",
+        "7.6",
+        "5,174",
+        "1.9",
+        "7,431"
+      ],
+      [
+        "Southern Province",
+        "Processing",
+        "33.3",
+        "2,754",
+        "70.8",
+        "4,137"
+      ],
+      [
+        "Jaffna District",
+        "Processing",
+        "52.6",
+        "1,793",
+        "97.1",
+        "646"
+      ],
+      [
+        "Galle District",
+        "Quarrying",
+        "34.3",
+        "6,380",
+        "48.7",
+        "2,094"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 12,
+        "columns": 19,
+        "empty_cell_ratio": 0.741,
+        "row_width_consistency": 0.351,
+        "numeric_body_ratio": 0.533,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.378,
+        "candidate_score": 0.218,
+        "table": [
+          [
+            "",
+            "Region",
+            "Sector",
+            "2022-23",
+            "Production",
+            "(000",
+            "tonnes)",
+            "2022-23",
+            "Value",
+            "of sales",
+            "($ million)",
+            "2023-24",
+            "Production",
+            "(000",
+            "tonnes)",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Sabaragamuwa",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "2023-24",
+            "Value",
+            "of sales",
+            "($"
+          ],
+          [
+            "",
+            "",
+            "Mining",
+            "94.9",
+            "",
+            "",
+            "",
+            "6,342",
+            "",
+            "",
+            "",
+            "10.9",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Kandy",
+            "District",
+            "Processing",
+            "14.2",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "7,633",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "1,457",
+            "",
+            "",
+            "",
+            "11.5",
+            "",
+            "",
+            "",
+            "4,506",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Central",
+            "Province",
+            "Quarrying",
+            "7.6",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "5,174",
+            "",
+            "",
+            "",
+            "1.9",
+            "",
+            "",
+            "",
+            "7,431",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Southern",
+            "Province",
+            "Processing",
+            "33.3",
+            "",
+            "",
+            "",
+            "2,754",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Jaffna",
+            "District",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "70.8",
+            "",
+            "",
+            "",
+            "4,137",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "Processing",
+            "52.6",
+            "",
+            "",
+            "",
+            "1,793",
+            "",
+            "",
+            "",
+            "97.1",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Galle",
+            "District",
+            "Quarrying",
+            "34.3",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "646",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "6,380",
+            "",
+            "",
+            "",
+            "48.7",
+            "",
+            "",
+            "",
+            "2,094",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 7,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.571,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.871,
+        "candidate_score": 0.841,
+        "table": [
+          [
+            "_",
+            "Region",
+            "Sector",
+            "2022-23 Production (000 tonnes)",
+            "2022-23 Value of sales ($ million)",
+            "2023-24 Production (000 tonnes)",
+            "2023-24 Value of sales ($ million)"
+          ],
+          [
+            "~ Sabaragamuwa",
+            "Mining",
+            "94.9",
+            "6,342",
+            "10.9",
+            "7,633",
+            "\u2014_"
+          ],
+          [
+            "~ Kandy District",
+            "Processing",
+            "14.2",
+            "1,457",
+            "11.5",
+            "4,506",
+            "a"
+          ],
+          [
+            "~ Central Province",
+            "Quarrying",
+            "7.6",
+            "5,174",
+            "1.9",
+            "7,431",
+            "a"
+          ],
+          [
+            "~ Southern Province",
+            "Processing",
+            "33.3",
+            "2,754",
+            "70.8",
+            "4,137",
+            "_"
+          ],
+          [
+            "~ Jaffna District",
+            "Processing",
+            "52.6",
+            "1,793",
+            "97.1",
+            "646",
+            "_"
+          ],
+          [
+            "~ Galle District",
+            "Quarrying",
+            "34.3",
+            "6,380",
+            "48.7",
+            "2,094",
+            "a"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_grouped_measures_016_scan.jpg",
+    "ruled": true,
+    "severity": "heavy",
+    "overflowing_cells": 0,
+    "style": "grouped_measures"
+  },
+  {
+    "item_id": "scan_summary_017",
+    "ground_truth": [
+      [
+        "Indicator",
+        "Number",
+        "Percentage",
+        "Change"
+      ],
+      [
+        "Southern Province",
+        "1,201",
+        "15.9%",
+        "+2.1"
+      ],
+      [
+        "Chemical products",
+        "8,511",
+        "4.9%",
+        "+1.9"
+      ],
+      [
+        "Plastic articles",
+        "4,337",
+        "57.5%",
+        "+21.7"
+      ],
+      [
+        "Western Province",
+        "7,852",
+        "18.0%",
+        "+1.2"
+      ],
+      [
+        "Uva Province",
+        "3,288",
+        "36.2%",
+        "-13.2"
+      ],
+      [
+        "Textiles and garments",
+        "1,089",
+        "60.0%",
+        "+18.4"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 6,
+        "empty_cell_ratio": 0.167,
+        "row_width_consistency": 0.833,
+        "numeric_body_ratio": 0.581,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.758,
+        "candidate_score": 0.728,
+        "table": [
+          [
+            "",
+            "Indicator",
+            "",
+            "Number",
+            "Percentage",
+            "Change"
+          ],
+          [
+            "Southern",
+            "",
+            "Province",
+            "1,201",
+            "15.9%",
+            "+2.1"
+          ],
+          [
+            "Chemical",
+            "",
+            "products",
+            "8,511",
+            "4.9%",
+            "+1.9"
+          ],
+          [
+            "Plastic",
+            "articles",
+            "",
+            "4,337",
+            "57.5%",
+            "+21.7"
+          ],
+          [
+            "Western",
+            "Province",
+            "",
+            "7,852",
+            "18.0%",
+            "+1.2"
+          ],
+          [
+            "Uva",
+            "Province",
+            "",
+            "3,288",
+            "36.2%",
+            "-13.2"
+          ],
+          [
+            "Textiles",
+            "and",
+            "garments",
+            "1,089",
+            "60.0%",
+            "+18.4"
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 4,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.75,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.925,
+        "candidate_score": 0.895,
+        "table": [
+          [
+            "Indicator",
+            "Number",
+            "Percentage",
+            "Change"
+          ],
+          [
+            "Southern Province",
+            "1,201",
+            "15.9%",
+            "+2.1"
+          ],
+          [
+            "Chemical products",
+            "8,511",
+            "4.9%",
+            "+1.9"
+          ],
+          [
+            "Plastic articles",
+            "4,337",
+            "57.5%",
+            "+21.7"
+          ],
+          [
+            "Western Province",
+            "7,852",
+            "18.0%",
+            "+1.2"
+          ],
+          [
+            "Uva Province",
+            "3,288",
+            "36.2%",
+            "-13.2"
+          ],
+          [
+            "Textiles and garments",
+            "1,089",
+            "60.0%",
+            "+18.4"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_summary_017_scan.jpg",
+    "ruled": false,
+    "severity": "heavy",
+    "overflowing_cells": 0,
+    "style": "summary"
+  },
+  {
+    "item_id": "scan_year_series_018",
+    "ground_truth": [
+      [
+        "Category",
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2023-24"
+      ],
+      [
+        "Machinery",
+        "4,399",
+        "6,371",
+        "1,663",
+        "7,074"
+      ],
+      [
+        "Petroleum products",
+        "6,756",
+        "1,360",
+        "3,784",
+        "5,951"
+      ],
+      [
+        "Tea exports",
+        "249",
+        "7,149",
+        "3,269",
+        "5,329"
+      ],
+      [
+        "Gems and jewellery",
+        "5,475",
+        "4,096",
+        "6,970",
+        "6,634"
+      ],
+      [
+        "Transport equipment",
+        "4,900",
+        "7,114",
+        "6,234",
+        "6,373"
+      ],
+      [
+        "Base metals",
+        "8,410",
+        "7,152",
+        "6,518",
+        "7,323"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 7,
+        "empty_cell_ratio": 0.163,
+        "row_width_consistency": 0.837,
+        "numeric_body_ratio": 0.667,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.786,
+        "candidate_score": 0.756,
+        "table": [
+          [
+            "",
+            "Category",
+            "",
+            "2020-21",
+            "2021-22",
+            "2022-23",
+            "2023-24"
+          ],
+          [
+            "Machinery",
+            "",
+            "",
+            "4,399",
+            "6,371",
+            "1,663",
+            "7,074"
+          ],
+          [
+            "Petroleum",
+            "",
+            "products",
+            "6,756",
+            "1,360",
+            "3,784",
+            "5,951"
+          ],
+          [
+            "Tea",
+            "exports",
+            "",
+            "249",
+            "7,149",
+            "3,269",
+            "5,329"
+          ],
+          [
+            "Gems",
+            "and",
+            "jewellery",
+            "5,475",
+            "4,096",
+            "6,970",
+            "6,634"
+          ],
+          [
+            "Transport",
+            "",
+            "equipment",
+            "4,900",
+            "7,114",
+            "6,234",
+            "6,373"
+          ],
+          [
+            "Base",
+            "metals",
+            "",
+            "8,410",
+            "7,152",
+            "6,518",
+            "7,323"
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 5,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.8,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.94,
+        "candidate_score": 0.91,
+        "table": [
+          [
+            "Category",
+            "2020-21",
+            "2021-22",
+            "2022-23",
+            "2023-24"
+          ],
+          [
+            "Machinery",
+            "4,399",
+            "6,371",
+            "1,663",
+            "7,074"
+          ],
+          [
+            "Petroleum products",
+            "6,756",
+            "1,360",
+            "3,784",
+            "5,951"
+          ],
+          [
+            "Tea exports",
+            "249",
+            "7,149",
+            "3,269",
+            "5,329"
+          ],
+          [
+            "Gems and jewellery",
+            "5,475",
+            "4,096",
+            "6,970",
+            "6,634"
+          ],
+          [
+            "Transport equipment",
+            "4,900",
+            "7,114",
+            "6,234",
+            "6,373"
+          ],
+          [
+            "Base metals",
+            "8,410",
+            "7,152",
+            "6,518",
+            "7,323"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_year_series_018_scan.jpg",
+    "ruled": true,
+    "severity": "light",
+    "overflowing_cells": 0,
+    "style": "year_series"
+  },
+  {
+    "item_id": "scan_grouped_measures_019",
+    "ground_truth": [
+      [
+        "Region",
+        "Sector",
+        "2021-22 Production (000 tonnes)",
+        "2021-22 Value of sales ($ million)",
+        "2022-23 Production (000 tonnes)",
+        "2022-23 Value of sales ($ million)"
+      ],
+      [
+        "Eastern Province",
+        "Processing",
+        "55.5",
+        "4,495",
+        "63.1",
+        "5,032"
+      ],
+      [
+        "Matara District",
+        "Quarrying",
+        "61.9",
+        "2,081",
+        "27.0",
+        "5,726"
+      ],
+      [
+        "Gampaha District",
+        "Processing",
+        "83.0",
+        "2,917",
+        "1.3",
+        "4,514"
+      ],
+      [
+        "Central Province",
+        "Quarrying",
+        "97.8",
+        "2,050",
+        "47.0",
+        "6,529"
+      ],
+      [
+        "Northern Province",
+        "Mining",
+        "60.5",
+        "5,767",
+        "55.3",
+        "5,584"
+      ],
+      [
+        "Kandy District",
+        "Mining",
+        "3.9",
+        "4,433",
+        "20.3",
+        "8,527"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 19,
+        "empty_cell_ratio": 0.549,
+        "row_width_consistency": 0.476,
+        "numeric_body_ratio": 0.571,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.497,
+        "candidate_score": 0.417,
+        "table": [
+          [
+            "",
+            "Region",
+            "Sector",
+            "2021-22",
+            "Production",
+            "(000",
+            "tonnes)",
+            "2021-22",
+            "Value",
+            "of sales",
+            "($ million)",
+            "2022-23",
+            "Production",
+            "(000",
+            "tonnes)",
+            "2022-23",
+            "Value",
+            "of sales",
+            "($ million)"
+          ],
+          [
+            "Eastern",
+            "Province",
+            "Processing",
+            "55.5",
+            "",
+            "",
+            "",
+            "4,495",
+            "",
+            "",
+            "",
+            "63.1",
+            "",
+            "",
+            "",
+            "5,032",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Matara",
+            "District",
+            "Quarrying",
+            "61.9",
+            "",
+            "",
+            "",
+            "2,081",
+            "",
+            "",
+            "",
+            "27.0",
+            "",
+            "",
+            "",
+            "5,726",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Gampaha",
+            "District",
+            "Processing",
+            "83.0",
+            "",
+            "",
+            "",
+            "2,917",
+            "",
+            "",
+            "",
+            "1.3",
+            "",
+            "",
+            "",
+            "4,514",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Central",
+            "Province",
+            "Quarrying",
+            "97.8",
+            "",
+            "",
+            "",
+            "2,050",
+            "",
+            "",
+            "",
+            "47.0",
+            "",
+            "",
+            "",
+            "6,529",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Northern",
+            "Province",
+            "Mining",
+            "60.5",
+            "",
+            "",
+            "",
+            "5,767",
+            "",
+            "",
+            "",
+            "55.3",
+            "",
+            "",
+            "",
+            "5,584",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Kandy",
+            "District",
+            "Mining",
+            "3.9",
+            "",
+            "",
+            "",
+            "4,433",
+            "",
+            "",
+            "",
+            "20.3",
+            "",
+            "",
+            "",
+            "8,527",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 6,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.667,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.9,
+        "candidate_score": 0.87,
+        "table": [
+          [
+            "Region",
+            "Sector",
+            "2021-22 Production (000 tonnes)",
+            "2021-22 Value of sales ($ million)",
+            "2022-23 Production (000 tonnes)",
+            "2022-23 Value of sales ($ million)"
+          ],
+          [
+            "Eastern Province",
+            "Processing",
+            "55.5",
+            "4,495",
+            "63.1",
+            "5,032"
+          ],
+          [
+            "Matara District",
+            "Quarrying",
+            "61.9",
+            "2,081",
+            "27.0",
+            "5,726"
+          ],
+          [
+            "Gampaha District",
+            "Processing",
+            "83.0",
+            "2,917",
+            "1.3",
+            "4,514"
+          ],
+          [
+            "Central Province",
+            "Quarrying",
+            "97.8",
+            "2,050",
+            "47.0",
+            "6,529"
+          ],
+          [
+            "Northern Province",
+            "Mining",
+            "60.5",
+            "5,767",
+            "55.3",
+            "5,584"
+          ],
+          [
+            "Kandy District",
+            "Mining",
+            "3.9",
+            "4,433",
+            "20.3",
+            "8,527"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_grouped_measures_019_scan.jpg",
+    "ruled": false,
+    "severity": "light",
+    "overflowing_cells": 0,
+    "style": "grouped_measures"
+  },
+  {
+    "item_id": "scan_summary_020",
+    "ground_truth": [
+      [
+        "Indicator",
+        "Number",
+        "Percentage",
+        "Change"
+      ],
+      [
+        "Colombo District",
+        "1,809",
+        "38.1%",
+        "+7.3"
+      ],
+      [
+        "Jaffna District",
+        "1,614",
+        "8.5%",
+        "-4.9"
+      ],
+      [
+        "Sabaragamuwa",
+        "4,784",
+        "54.5%",
+        "+11.3"
+      ],
+      [
+        "Galle District",
+        "7,349",
+        "5.6%",
+        "-20.8"
+      ],
+      [
+        "Machinery",
+        "8,850",
+        "59.4%",
+        "+9.0"
+      ],
+      [
+        "Petroleum products",
+        "5,528",
+        "20.3%",
+        "-4.8"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 5,
+        "empty_cell_ratio": 0.086,
+        "row_width_consistency": 0.914,
+        "numeric_body_ratio": 0.643,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.833,
+        "candidate_score": 0.803,
+        "table": [
+          [
+            "",
+            "Indicator",
+            "Number",
+            "Percentage",
+            "Change"
+          ],
+          [
+            "Colombo",
+            "District",
+            "1,809",
+            "38.1%",
+            "+7.3"
+          ],
+          [
+            "Jaffna",
+            "District",
+            "1,614",
+            "8.5%",
+            "-4.9"
+          ],
+          [
+            "Sabaragamuwa",
+            "",
+            "4,784",
+            "54.5%",
+            "+11.3"
+          ],
+          [
+            "Galle",
+            "District",
+            "7,349",
+            "5.6%",
+            "-20.8"
+          ],
+          [
+            "Machinery",
+            "",
+            "8,850",
+            "59.4%",
+            "+9.0"
+          ],
+          [
+            "Petroleum",
+            "products",
+            "5,528",
+            "20.3%",
+            "-4.8"
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 4,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.75,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.925,
+        "candidate_score": 0.895,
+        "table": [
+          [
+            "Indicator",
+            "Number",
+            "Percentage",
+            "Change"
+          ],
+          [
+            "Colombo District",
+            "1,809",
+            "38.1%",
+            "+7.3"
+          ],
+          [
+            "Jaffna District",
+            "1,614",
+            "8.5%",
+            "-4.9"
+          ],
+          [
+            "Sabaragamuwa",
+            "4,784",
+            "54.5%",
+            "+11.3"
+          ],
+          [
+            "Galle District",
+            "7,349",
+            "5.6%",
+            "-20.8"
+          ],
+          [
+            "Machinery",
+            "8,850",
+            "59.4%",
+            "+9.0"
+          ],
+          [
+            "Petroleum products",
+            "5,528",
+            "20.3%",
+            "-4.8"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_summary_020_scan.jpg",
+    "ruled": true,
+    "severity": "light",
+    "overflowing_cells": 0,
+    "style": "summary"
+  },
+  {
+    "item_id": "scan_year_series_021",
+    "ground_truth": [
+      [
+        "Category",
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2023-24"
+      ],
+      [
+        "Rubber exports",
+        "7,940",
+        "4,526",
+        "7,549",
+        "4,861"
+      ],
+      [
+        "Petroleum products",
+        "8,037",
+        "4,119",
+        "3,473",
+        "7,493"
+      ],
+      [
+        "Plastic articles",
+        "7,828",
+        "7,245",
+        "531",
+        "8,007"
+      ],
+      [
+        "Textiles and garments",
+        "4,242",
+        "1,887",
+        "1,682",
+        "5,046"
+      ],
+      [
+        "Chemical products",
+        "1,638",
+        "4,367",
+        "4,883",
+        "2,756"
+      ],
+      [
+        "Gems and jewellery",
+        "2,170",
+        "3,967",
+        "1,723",
+        "2,341"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 7,
+        "empty_cell_ratio": 0.122,
+        "row_width_consistency": 0.878,
+        "numeric_body_ratio": 0.632,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.804,
+        "candidate_score": 0.774,
+        "table": [
+          [
+            "",
+            "Category",
+            "",
+            "2020-21",
+            "2021-22",
+            "2022-23",
+            "2023-24"
+          ],
+          [
+            "Rubber",
+            "exports",
+            "",
+            "7,940",
+            "4,526",
+            "7,549",
+            "4,861"
+          ],
+          [
+            "Petroleum",
+            "",
+            "products",
+            "8,037",
+            "4,119",
+            "3,473",
+            "7,493"
+          ],
+          [
+            "Plastic",
+            "articles",
+            "",
+            "7,828",
+            "7,245",
+            "531",
+            "8,007"
+          ],
+          [
+            "Textiles",
+            "and",
+            "garments",
+            "4,242",
+            "1,887",
+            "1,682",
+            "5,046"
+          ],
+          [
+            "Chemical",
+            "",
+            "products",
+            "1,638",
+            "4,367",
+            "4,883",
+            "2,756"
+          ],
+          [
+            "Gems",
+            "and",
+            "jewellery",
+            "2,170",
+            "3,967",
+            "1,723",
+            "2,341"
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 5,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.8,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.94,
+        "candidate_score": 0.91,
+        "table": [
+          [
+            "Category",
+            "2020-21",
+            "2021-22",
+            "2022-23",
+            "2023-24"
+          ],
+          [
+            "Rubber exports",
+            "7,940",
+            "4,526",
+            "7,549",
+            "4,861"
+          ],
+          [
+            "Petroleum products",
+            "8,037",
+            "4,119",
+            "3,473",
+            "7,493"
+          ],
+          [
+            "Plastic articles",
+            "7,828",
+            "7,245",
+            "531",
+            "8,007"
+          ],
+          [
+            "Textiles and garments",
+            "4,242",
+            "1,887",
+            "1,682",
+            "5,046"
+          ],
+          [
+            "Chemical products",
+            "1,638",
+            "4,367",
+            "4,883",
+            "2,756"
+          ],
+          [
+            "Gems and jewellery",
+            "2,170",
+            "3,967",
+            "1,723",
+            "2,341"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_year_series_021_scan.jpg",
+    "ruled": false,
+    "severity": "moderate",
+    "overflowing_cells": 0,
+    "style": "year_series"
+  },
+  {
+    "item_id": "scan_grouped_measures_022",
+    "ground_truth": [
+      [
+        "Region",
+        "Sector",
+        "2020-21 Production (000 tonnes)",
+        "2020-21 Value of sales ($ million)",
+        "2021-22 Production (000 tonnes)",
+        "2021-22 Value of sales ($ million)"
+      ],
+      [
+        "Western Province",
+        "Mining",
+        "82.1",
+        "947",
+        "83.1",
+        "2,138"
+      ],
+      [
+        "Central Province",
+        "Processing",
+        "97.5",
+        "7,125",
+        "94.9",
+        "6,218"
+      ],
+      [
+        "Jaffna District",
+        "Processing",
+        "18.8",
+        "1,996",
+        "45.0",
+        "2,514"
+      ],
+      [
+        "Uva Province",
+        "Quarrying",
+        "25.7",
+        "6,873",
+        "34.7",
+        "4,544"
+      ],
+      [
+        "Eastern Province",
+        "Processing",
+        "82.0",
+        "6,961",
+        "58.5",
+        "7,369"
+      ],
+      [
+        "Kandy District",
+        "Mining",
+        "60.0",
+        "5,529",
+        "23.0",
+        "5,382"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 19,
+        "empty_cell_ratio": 0.549,
+        "row_width_consistency": 0.476,
+        "numeric_body_ratio": 0.571,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.497,
+        "candidate_score": 0.417,
+        "table": [
+          [
+            "",
+            "Region",
+            "Sector",
+            "2020-21",
+            "Production",
+            "(000",
+            "tonnes)",
+            "2020-21",
+            "Value",
+            "of sales",
+            "($ million)",
+            "2021-22",
+            "Production",
+            "(000",
+            "tonnes)",
+            "2021-22",
+            "Value",
+            "of sales",
+            "($ million)"
+          ],
+          [
+            "Western",
+            "Province",
+            "Mining",
+            "82.1",
+            "",
+            "",
+            "",
+            "947",
+            "",
+            "",
+            "",
+            "83.1",
+            "",
+            "",
+            "",
+            "2,138",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Central",
+            "Province",
+            "Processing",
+            "97.5",
+            "",
+            "",
+            "",
+            "7,125",
+            "",
+            "",
+            "",
+            "94.9",
+            "",
+            "",
+            "",
+            "6,218",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Jaffna",
+            "District",
+            "Processing",
+            "18.8",
+            "",
+            "",
+            "",
+            "1,996",
+            "",
+            "",
+            "",
+            "45.0",
+            "",
+            "",
+            "",
+            "2,514",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Uva",
+            "Province",
+            "Quarrying",
+            "25.7",
+            "",
+            "",
+            "",
+            "6,873",
+            "",
+            "",
+            "",
+            "34.7",
+            "",
+            "",
+            "",
+            "4,544",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Eastern",
+            "Province",
+            "Processing",
+            "82.0",
+            "",
+            "",
+            "",
+            "6,961",
+            "",
+            "",
+            "",
+            "58.5",
+            "",
+            "",
+            "",
+            "7,369",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Kandy",
+            "District",
+            "Mining",
+            "60.0",
+            "",
+            "",
+            "",
+            "5,529",
+            "",
+            "",
+            "",
+            "23.0",
+            "",
+            "",
+            "",
+            "5,382",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 6,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.667,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.9,
+        "candidate_score": 0.87,
+        "table": [
+          [
+            "Region",
+            "Sector",
+            "2020-21 Production (000 tonnes)",
+            "2020-21 Value of sales ($ million)",
+            "2021-22 Production (000 tonnes)",
+            "2021-22 Value of sales ($ million)"
+          ],
+          [
+            "Western Province",
+            "Mining",
+            "82.1",
+            "947",
+            "83.1",
+            "2,138"
+          ],
+          [
+            "Central Province",
+            "Processing",
+            "97.5",
+            "7,125",
+            "94.9",
+            "6,218"
+          ],
+          [
+            "Jaffna District",
+            "Processing",
+            "18.8",
+            "1,996",
+            "45.0",
+            "2,514"
+          ],
+          [
+            "Uva Province",
+            "Quarrying",
+            "25.7",
+            "6,873",
+            "34.7",
+            "4,544"
+          ],
+          [
+            "Eastern Province",
+            "Processing",
+            "82.0",
+            "6,961",
+            "58.5",
+            "7,369"
+          ],
+          [
+            "Kandy District",
+            "Mining",
+            "60.0",
+            "5,529",
+            "23.0",
+            "5,382"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_grouped_measures_022_scan.jpg",
+    "ruled": true,
+    "severity": "moderate",
+    "overflowing_cells": 0,
+    "style": "grouped_measures"
+  },
+  {
+    "item_id": "scan_summary_023",
+    "ground_truth": [
+      [
+        "Indicator",
+        "Number",
+        "Percentage",
+        "Change"
+      ],
+      [
+        "Rubber exports",
+        "7,615",
+        "17.8%",
+        "+1.5"
+      ],
+      [
+        "Base metals",
+        "1,284",
+        "32.2%",
+        "-20.9"
+      ],
+      [
+        "Kandy District",
+        "148",
+        "15.0%",
+        "-9.6"
+      ],
+      [
+        "Northern Province",
+        "3,769",
+        "14.6%",
+        "-8.4"
+      ],
+      [
+        "Colombo District",
+        "7,115",
+        "12.9%",
+        "+17.3"
+      ],
+      [
+        "Petroleum products",
+        "235",
+        "27.0%",
+        "-20.8"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 5,
+        "empty_cell_ratio": 0.029,
+        "row_width_consistency": 0.971,
+        "numeric_body_ratio": 0.6,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.86,
+        "candidate_score": 0.83,
+        "table": [
+          [
+            "",
+            "Indicator",
+            "Number",
+            "Percentage",
+            "Change"
+          ],
+          [
+            "Rubber",
+            "exports",
+            "7,615",
+            "17.8%",
+            "+1.5"
+          ],
+          [
+            "Base",
+            "metals",
+            "1,284",
+            "32.2%",
+            "-20.9"
+          ],
+          [
+            "Kandy",
+            "District",
+            "148",
+            "15.0%",
+            "-9.6"
+          ],
+          [
+            "Northern",
+            "Province",
+            "3,769",
+            "14.6%",
+            "-8.4"
+          ],
+          [
+            "Colombo",
+            "District",
+            "7,115",
+            "12.9%",
+            "+17.3"
+          ],
+          [
+            "Petroleum",
+            "products",
+            "235",
+            "27.0%",
+            "-20.8"
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 4,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.75,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.925,
+        "candidate_score": 0.895,
+        "table": [
+          [
+            "Indicator",
+            "Number",
+            "Percentage",
+            "Change"
+          ],
+          [
+            "Rubber exports",
+            "7,615",
+            "17.8%",
+            "+1.5"
+          ],
+          [
+            "Base metals",
+            "1,284",
+            "32.2%",
+            "-20.9"
+          ],
+          [
+            "Kandy District",
+            "148",
+            "15.0%",
+            "-9.6"
+          ],
+          [
+            "Northern Province",
+            "3,769",
+            "14.6%",
+            "-8.4"
+          ],
+          [
+            "Colombo District",
+            "7,115",
+            "12.9%",
+            "+17.3"
+          ],
+          [
+            "Petroleum products",
+            "235",
+            "27.0%",
+            "-20.8"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_summary_023_scan.jpg",
+    "ruled": false,
+    "severity": "moderate",
+    "overflowing_cells": 0,
+    "style": "summary"
+  },
+  {
+    "item_id": "scan_year_series_024",
+    "ground_truth": [
+      [
+        "Category",
+        "2021-22",
+        "2022-23",
+        "2023-24",
+        "2024-25"
+      ],
+      [
+        "Gems and jewellery",
+        "3,962",
+        "1,958",
+        "2,481",
+        "8,075"
+      ],
+      [
+        "Plastic articles",
+        "3,952",
+        "5,335",
+        "4,458",
+        "6,735"
+      ],
+      [
+        "Transport equipment",
+        "5,215",
+        "8,501",
+        "8,058",
+        "5,247"
+      ],
+      [
+        "Petroleum products",
+        "6,906",
+        "5,369",
+        "7,021",
+        "3,853"
+      ],
+      [
+        "Coconut products",
+        "2,585",
+        "6,699",
+        "6,175",
+        "6,597"
+      ],
+      [
+        "Food and beverages",
+        "7,178",
+        "3,042",
+        "8,176",
+        "3,342"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 12,
+        "columns": 7,
+        "empty_cell_ratio": 0.488,
+        "row_width_consistency": 0.597,
+        "numeric_body_ratio": 0.632,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.582,
+        "candidate_score": 0.552,
+        "table": [
+          [
+            "",
+            "Category",
+            "",
+            "2021-22",
+            "2022-23",
+            "2023-24",
+            "2024-25"
+          ],
+          [
+            "Gems",
+            "and",
+            "jewellery",
+            "3,962",
+            "1,958",
+            "2,481",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "8,075"
+          ],
+          [
+            "Plastic",
+            "articles",
+            "",
+            "3,952",
+            "5,335",
+            "4,458",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "6,735"
+          ],
+          [
+            "Transport",
+            "",
+            "equipment",
+            "5,215",
+            "8,501",
+            "8,058",
+            "5,247"
+          ],
+          [
+            "Petroleum",
+            "",
+            "products",
+            "6,906",
+            "5,369",
+            "7,021",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "3,853"
+          ],
+          [
+            "Coconut",
+            "",
+            "products",
+            "2,585",
+            "6,699",
+            "6,175",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "6,597"
+          ],
+          [
+            "Food",
+            "and",
+            "beverages",
+            "7,178",
+            "3,042",
+            "8,176",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "3,342"
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 6,
+        "empty_cell_ratio": 0.119,
+        "row_width_consistency": 0.881,
+        "numeric_body_ratio": 0.75,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.842,
+        "candidate_score": 0.812,
+        "table": [
+          [
+            "Category",
+            "2021-22",
+            "2022-23",
+            "2023-24",
+            "2024-25",
+            ""
+          ],
+          [
+            "Gems and jewellery",
+            "3,962",
+            "1,958",
+            "2,481",
+            "8,075",
+            ""
+          ],
+          [
+            "Plastic articles",
+            "3,952",
+            "5,335",
+            "4,458",
+            "6,735",
+            "."
+          ],
+          [
+            "Transport equipment",
+            "5,215",
+            "8,501",
+            "8,058",
+            "5,247",
+            "."
+          ],
+          [
+            "Petroleum products",
+            "6,906",
+            "5,369",
+            "7,021",
+            "3,853",
+            ""
+          ],
+          [
+            "Coconut products",
+            "2,585",
+            "6,699",
+            "6,175",
+            "6,597",
+            ""
+          ],
+          [
+            "Food and beverages",
+            "7,178",
+            "3,042",
+            "8,176",
+            "3,342",
+            ""
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_year_series_024_scan.jpg",
+    "ruled": true,
+    "severity": "heavy",
+    "overflowing_cells": 0,
+    "style": "year_series"
+  },
+  {
+    "item_id": "scan_grouped_measures_025",
+    "ground_truth": [
+      [
+        "Region",
+        "Sector",
+        "2021-22 Production (000 tonnes)",
+        "2021-22 Value of sales ($ million)",
+        "2022-23 Production (000 tonnes)",
+        "2022-23 Value of sales ($ million)"
+      ],
+      [
+        "Northern Province",
+        "Mining",
+        "30.1",
+        "282",
+        "55.6",
+        "5,866"
+      ],
+      [
+        "Matara District",
+        "Quarrying",
+        "19.3",
+        "4,104",
+        "6.9",
+        "241"
+      ],
+      [
+        "Colombo District",
+        "Mining",
+        "17.8",
+        "8,830",
+        "42.1",
+        "2,313"
+      ],
+      [
+        "Galle District",
+        "Mining",
+        "48.5",
+        "8,130",
+        "77.2",
+        "7,805"
+      ],
+      [
+        "Sabaragamuwa",
+        "Processing",
+        "44.7",
+        "4,979",
+        "17.9",
+        "3,819"
+      ],
+      [
+        "Eastern Province",
+        "Mining",
+        "48.6",
+        "5,884",
+        "65.4",
+        "4,763"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 12,
+        "columns": 19,
+        "empty_cell_ratio": 0.741,
+        "row_width_consistency": 0.289,
+        "numeric_body_ratio": 0.571,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.365,
+        "candidate_score": 0.205,
+        "table": [
+          [
+            "",
+            "Region",
+            "Sector",
+            "2021-22",
+            "Production",
+            "(000",
+            "tonnes)",
+            "2021-22",
+            "Value",
+            "of sales",
+            "($ million)",
+            "2022-23",
+            "Production",
+            "(000",
+            "tonnes)",
+            "2022-23",
+            "Value",
+            "of sales",
+            ""
+          ],
+          [
+            "Northern",
+            "Province",
+            "Mining",
+            "30.1",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "($ million)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "282",
+            "",
+            "",
+            "",
+            "55.6",
+            "",
+            "",
+            "",
+            "5,866",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Matara",
+            "District",
+            "Quarrying",
+            "19.3",
+            "",
+            "",
+            "",
+            "4,104",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "6.9",
+            "",
+            "",
+            "",
+            "241",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Colombo",
+            "District",
+            "Mining",
+            "17.8",
+            "",
+            "",
+            "",
+            "8,830",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "42.1",
+            "",
+            "",
+            "",
+            "2,313",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Galle",
+            "District",
+            "Mining",
+            "48.5",
+            "",
+            "",
+            "",
+            "8,130",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "77.2",
+            "",
+            "",
+            "",
+            "7,805",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Sabaragamuwa",
+            "",
+            "Processing",
+            "44.7",
+            "",
+            "",
+            "",
+            "4,979",
+            "",
+            "",
+            "",
+            "17.9",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Eastern",
+            "Province",
+            "Mining",
+            "48.6",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "3,819",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "5,884",
+            "",
+            "",
+            "",
+            "65.4",
+            "",
+            "",
+            "",
+            "4,763",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 6,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.667,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.9,
+        "candidate_score": 0.87,
+        "table": [
+          [
+            "Region",
+            "Sector",
+            "2021-22 Production (000 tonnes)",
+            "2021-22 Value of sales ($ million)",
+            "2022-23 Production (000 tonnes)",
+            "2022-23 Value of sales ($ million)"
+          ],
+          [
+            "Northern Province",
+            "Mining",
+            "30.1",
+            "282",
+            "55.6",
+            "5,866"
+          ],
+          [
+            "Matara District",
+            "Quarrying",
+            "19.3",
+            "4,104",
+            "6.9",
+            "241"
+          ],
+          [
+            "Colombo District",
+            "Mining",
+            "17.8",
+            "8,830",
+            "42.1",
+            "2,313"
+          ],
+          [
+            "Galle District",
+            "Mining",
+            "48.5",
+            "8,130",
+            "77.2",
+            "7,805"
+          ],
+          [
+            "Sabaragamuwa",
+            "Processing",
+            "44.7",
+            "4,979",
+            "17.9",
+            "3,819"
+          ],
+          [
+            "Eastern Province",
+            "Mining",
+            "48.6",
+            "5,884",
+            "65.4",
+            "4,763"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_grouped_measures_025_scan.jpg",
+    "ruled": false,
+    "severity": "heavy",
+    "overflowing_cells": 0,
+    "style": "grouped_measures"
+  },
+  {
+    "item_id": "scan_summary_026",
+    "ground_truth": [
+      [
+        "Indicator",
+        "Number",
+        "Percentage",
+        "Change"
+      ],
+      [
+        "Petroleum products",
+        "4,023",
+        "0.9%",
+        "-17.2"
+      ],
+      [
+        "Gems and jewellery",
+        "1,963",
+        "59.3%",
+        "-5.7"
+      ],
+      [
+        "Colombo District",
+        "903",
+        "9.8%",
+        "+3.1"
+      ],
+      [
+        "Tea exports",
+        "4,826",
+        "24.6%",
+        "+22.9"
+      ],
+      [
+        "Matara District",
+        "3,795",
+        "50.1%",
+        "+1.5"
+      ],
+      [
+        "Northern Province",
+        "5,301",
+        "39.2%",
+        "-19.6"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 5,
+        "empty_cell_ratio": 0.029,
+        "row_width_consistency": 0.971,
+        "numeric_body_ratio": 0.6,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.86,
+        "candidate_score": 0.83,
+        "table": [
+          [
+            "",
+            "Indicator",
+            "Number",
+            "Percentage",
+            "Change"
+          ],
+          [
+            "Petroleum",
+            "products",
+            "4,023",
+            "0.9%",
+            "-17.2"
+          ],
+          [
+            "Gems",
+            "and jewellery",
+            "1,963",
+            "59.3%",
+            "-5.7"
+          ],
+          [
+            "Colombo",
+            "District",
+            "903",
+            "9.8%",
+            "+3.1"
+          ],
+          [
+            "Tea",
+            "exports",
+            "4,826",
+            "24.6%",
+            "+22.9"
+          ],
+          [
+            "Matara",
+            "District",
+            "3,795",
+            "50.1%",
+            "+1.5"
+          ],
+          [
+            "Northern",
+            "Province",
+            "5,301",
+            "39.2%",
+            "-19.6"
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 4,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.75,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.925,
+        "candidate_score": 0.895,
+        "table": [
+          [
+            "Indicator",
+            "Number",
+            "Percentage",
+            "Change"
+          ],
+          [
+            "Petroleum products",
+            "4,023",
+            "0.9%",
+            "-17.2"
+          ],
+          [
+            "Gems and jewellery",
+            "1,963",
+            "59.3%",
+            "-5.7"
+          ],
+          [
+            "Colombo District",
+            "903",
+            "9.8%",
+            "+3.1"
+          ],
+          [
+            "Tea exports",
+            "4,826",
+            "24.6%",
+            "+22.9"
+          ],
+          [
+            "Matara District",
+            "3,795",
+            "50.1%",
+            "+1.5"
+          ],
+          [
+            "Northern Province",
+            "5,301",
+            "39.2%",
+            "-19.6"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_summary_026_scan.jpg",
+    "ruled": true,
+    "severity": "heavy",
+    "overflowing_cells": 0,
+    "style": "summary"
+  },
+  {
+    "item_id": "scan_year_series_027",
+    "ground_truth": [
+      [
+        "Category",
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2023-24"
+      ],
+      [
+        "Food and beverages",
+        "1,505",
+        "6,751",
+        "8,829",
+        "8,557"
+      ],
+      [
+        "Textiles and garments",
+        "3,702",
+        "1,767",
+        "8,703",
+        "743"
+      ],
+      [
+        "Machinery",
+        "4,190",
+        "258",
+        "4,018",
+        "5,697"
+      ],
+      [
+        "Petroleum products",
+        "1,333",
+        "8,333",
+        "1,394",
+        "4,356"
+      ],
+      [
+        "Gems and jewellery",
+        "3,687",
+        "5,639",
+        "4,112",
+        "1,782"
+      ],
+      [
+        "Rubber exports",
+        "5,258",
+        "7,512",
+        "7,358",
+        "4,393"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 7,
+        "empty_cell_ratio": 0.143,
+        "row_width_consistency": 0.857,
+        "numeric_body_ratio": 0.649,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.795,
+        "candidate_score": 0.765,
+        "table": [
+          [
+            "",
+            "Category",
+            "",
+            "2020-21",
+            "2021-22",
+            "2022-23",
+            "2023-24"
+          ],
+          [
+            "Food",
+            "and",
+            "beverages",
+            "1,505",
+            "6,751",
+            "8,829",
+            "8,557"
+          ],
+          [
+            "Textiles",
+            "",
+            "and garments",
+            "3,702",
+            "1,767",
+            "8,703",
+            "743"
+          ],
+          [
+            "Machinery",
+            "",
+            "",
+            "4,190",
+            "258",
+            "4,018",
+            "5,697"
+          ],
+          [
+            "Petroleum",
+            "",
+            "products",
+            "1,333",
+            "8,333",
+            "1,394",
+            "4,356"
+          ],
+          [
+            "Gems",
+            "and",
+            "jewellery",
+            "3,687",
+            "5,639",
+            "4,112",
+            "1,782"
+          ],
+          [
+            "Rubber",
+            "exports",
+            "",
+            "5,258",
+            "7,512",
+            "7,358",
+            "4,393"
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 5,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.8,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.94,
+        "candidate_score": 0.91,
+        "table": [
+          [
+            "Category",
+            "2020-21",
+            "2021-22",
+            "2022-23",
+            "2023-24"
+          ],
+          [
+            "Food and beverages",
+            "1,505",
+            "6,751",
+            "8,829",
+            "8,557"
+          ],
+          [
+            "Textiles and garments",
+            "3,702",
+            "1,767",
+            "8,703",
+            "743"
+          ],
+          [
+            "Machinery",
+            "4,190",
+            "258",
+            "4,018",
+            "5,697"
+          ],
+          [
+            "Petroleum products",
+            "1,333",
+            "8,333",
+            "1,394",
+            "4,356"
+          ],
+          [
+            "Gems and jewellery",
+            "3,687",
+            "5,639",
+            "4,112",
+            "1,782"
+          ],
+          [
+            "Rubber exports",
+            "5,258",
+            "7,512",
+            "7,358",
+            "4,393"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_year_series_027_scan.jpg",
+    "ruled": false,
+    "severity": "light",
+    "overflowing_cells": 0,
+    "style": "year_series"
+  },
+  {
+    "item_id": "scan_grouped_measures_028",
+    "ground_truth": [
+      [
+        "Region",
+        "Sector",
+        "2020-21 Production (000 tonnes)",
+        "2020-21 Value of sales ($ million)",
+        "2021-22 Production (000 tonnes)",
+        "2021-22 Value of sales ($ million)"
+      ],
+      [
+        "Kandy District",
+        "Quarrying",
+        "73.7",
+        "2,037",
+        "59.1",
+        "5,115"
+      ],
+      [
+        "Western Province",
+        "Processing",
+        "50.4",
+        "4,810",
+        "35.5",
+        "821"
+      ],
+      [
+        "Eastern Province",
+        "Quarrying",
+        "95.7",
+        "7,456",
+        "8.9",
+        "3,558"
+      ],
+      [
+        "Uva Province",
+        "Mining",
+        "52.6",
+        "1,776",
+        "92.3",
+        "7,397"
+      ],
+      [
+        "Sabaragamuwa",
+        "Mining",
+        "72.5",
+        "6,987",
+        "14.2",
+        "1,309"
+      ],
+      [
+        "Jaffna District",
+        "Processing",
+        "43.5",
+        "2,683",
+        "13.5",
+        "2,627"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 19,
+        "empty_cell_ratio": 0.556,
+        "row_width_consistency": 0.468,
+        "numeric_body_ratio": 0.585,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.496,
+        "candidate_score": 0.336,
+        "table": [
+          [
+            "",
+            "Region",
+            "Sector",
+            "2020-21",
+            "Production",
+            "(000",
+            "tonnes)",
+            "2020-21",
+            "Value",
+            "of sales",
+            "($ million)",
+            "2021-22",
+            "Production",
+            "(000",
+            "tonnes)",
+            "2021-22",
+            "Value",
+            "of sales",
+            "($ million)"
+          ],
+          [
+            "Kandy",
+            "District",
+            "Quarrying",
+            "73.7",
+            "",
+            "",
+            "",
+            "2,037",
+            "",
+            "",
+            "",
+            "59.1",
+            "",
+            "",
+            "",
+            "5,115",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Western",
+            "Province",
+            "Processing",
+            "50.4",
+            "",
+            "",
+            "",
+            "4,810",
+            "",
+            "",
+            "",
+            "35.5",
+            "",
+            "",
+            "",
+            "821",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Eastern",
+            "Province",
+            "Quarrying",
+            "95.7",
+            "",
+            "",
+            "",
+            "7,456",
+            "",
+            "",
+            "",
+            "8.9",
+            "",
+            "",
+            "",
+            "3,558",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Uva",
+            "Province",
+            "Mining",
+            "52.6",
+            "",
+            "",
+            "",
+            "1,776",
+            "",
+            "",
+            "",
+            "92.3",
+            "",
+            "",
+            "",
+            "7,397",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Sabaragamuwa",
+            "",
+            "Mining",
+            "72.5",
+            "",
+            "",
+            "",
+            "6,987",
+            "",
+            "",
+            "",
+            "14.2",
+            "",
+            "",
+            "",
+            "1,309",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Jaffna",
+            "District",
+            "Processing",
+            "43.5",
+            "",
+            "",
+            "",
+            "2,683",
+            "",
+            "",
+            "",
+            "13.5",
+            "",
+            "",
+            "",
+            "2,627",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 6,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.667,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.9,
+        "candidate_score": 0.87,
+        "table": [
+          [
+            "Region",
+            "Sector",
+            "2020-21 Production (000 tonnes)",
+            "2020-21 Value of sales ($ million)",
+            "2021-22 Production (000 tonnes)",
+            "2021-22 Value of sales ($ million)"
+          ],
+          [
+            "Kandy District",
+            "Quarrying",
+            "73.7",
+            "2,037",
+            "59.1",
+            "5,115"
+          ],
+          [
+            "Western Province",
+            "Processing",
+            "50.4",
+            "4,810",
+            "35.5",
+            "821"
+          ],
+          [
+            "Eastern Province",
+            "Quarrying",
+            "95.7",
+            "7,456",
+            "8.9",
+            "3,558"
+          ],
+          [
+            "Uva Province",
+            "Mining",
+            "52.6",
+            "1,776",
+            "92.3",
+            "7,397"
+          ],
+          [
+            "Sabaragamuwa",
+            "Mining",
+            "72.5",
+            "6,987",
+            "14.2",
+            "1,309"
+          ],
+          [
+            "Jaffna District",
+            "Processing",
+            "43.5",
+            "2,683",
+            "13.5",
+            "2,627"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_grouped_measures_028_scan.jpg",
+    "ruled": true,
+    "severity": "light",
+    "overflowing_cells": 0,
+    "style": "grouped_measures"
+  },
+  {
+    "item_id": "scan_summary_029",
+    "ground_truth": [
+      [
+        "Indicator",
+        "Number",
+        "Percentage",
+        "Change"
+      ],
+      [
+        "Southern Province",
+        "4,509",
+        "54.2%",
+        "-13.9"
+      ],
+      [
+        "North Central",
+        "6,487",
+        "1.5%",
+        "-19.2"
+      ],
+      [
+        "Gampaha District",
+        "2,853",
+        "38.4%",
+        "-9.0"
+      ],
+      [
+        "Machinery",
+        "1,167",
+        "45.6%",
+        "+11.4"
+      ],
+      [
+        "Matara District",
+        "3,645",
+        "17.8%",
+        "-10.3"
+      ],
+      [
+        "Petroleum products",
+        "8,371",
+        "47.3%",
+        "-18.9"
+      ]
+    ],
+    "candidates": [
+      {
+        "method": "ocr_coordinates",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 5,
+        "empty_cell_ratio": 0.057,
+        "row_width_consistency": 0.943,
+        "numeric_body_ratio": 0.621,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.846,
+        "candidate_score": 0.816,
+        "table": [
+          [
+            "",
+            "Indicator",
+            "Number",
+            "Percentage",
+            "Change"
+          ],
+          [
+            "Southern",
+            "Province",
+            "4,509",
+            "54.2%",
+            "-13.9"
+          ],
+          [
+            "North",
+            "Central",
+            "6,487",
+            "1.5%",
+            "-19.2"
+          ],
+          [
+            "Gampaha",
+            "District",
+            "2,853",
+            "38.4%",
+            "-9.0"
+          ],
+          [
+            "Machinery",
+            "",
+            "1,167",
+            "45.6%",
+            "+11.4"
+          ],
+          [
+            "Matara",
+            "District",
+            "3,645",
+            "17.8%",
+            "-10.3"
+          ],
+          [
+            "Petroleum",
+            "products",
+            "8,371",
+            "47.3%",
+            "-18.9"
+          ]
+        ]
+      },
+      {
+        "method": "ocr_whitespace",
+        "table_index": 1,
+        "rows": 7,
+        "columns": 4,
+        "empty_cell_ratio": 0.0,
+        "row_width_consistency": 1,
+        "numeric_body_ratio": 0.75,
+        "key_value_ratio": 0.0,
+        "table_quality_index": 0.925,
+        "candidate_score": 0.895,
+        "table": [
+          [
+            "Indicator",
+            "Number",
+            "Percentage",
+            "Change"
+          ],
+          [
+            "Southern Province",
+            "4,509",
+            "54.2%",
+            "-13.9"
+          ],
+          [
+            "North Central",
+            "6,487",
+            "1.5%",
+            "-19.2"
+          ],
+          [
+            "Gampaha District",
+            "2,853",
+            "38.4%",
+            "-9.0"
+          ],
+          [
+            "Machinery",
+            "1,167",
+            "45.6%",
+            "+11.4"
+          ],
+          [
+            "Matara District",
+            "3,645",
+            "17.8%",
+            "-10.3"
+          ],
+          [
+            "Petroleum products",
+            "8,371",
+            "47.3%",
+            "-18.9"
+          ]
+        ]
+      }
+    ],
+    "scan_image": "outputs/tqcascade_scanned_v2/scans/scan_summary_029_scan.jpg",
+    "ruled": false,
+    "severity": "light",
+    "overflowing_cells": 0,
+    "style": "summary"
+  }
+]

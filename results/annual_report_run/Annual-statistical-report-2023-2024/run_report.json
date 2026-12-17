@@ -1,0 +1,26 @@
+{
+  "pdf": "inputs/pdfs/Annual-statistical-report-2023-2024.pdf",
+  "pages_total": 33,
+  "candidate_pages": 31,
+  "tables_processed": 31,
+  "tier_counts": {
+    "reject_non_table": 4,
+    "accept_without_llm": 26,
+    "local_llm_review": 1
+  },
+  "tier_counts_labelled": {
+    "Rejected (not a table)": 4,
+    "Accepted (no model)": 26,
+    "Local open-weights LLM": 1
+  },
+  "escalated_tables": 1,
+  "disagreement_flags": 4,
+  "model_spend": 0.0,
+  "all_frontier_model_spend": 2.48,
+  "model_spend_saving": 2.48,
+  "model_spend_saving_pct": 100.0,
+  "human_review_tables": 0,
+  "human_review_cost": 0.0,
+  "total_cost_including_human_time": 0.0,
+  "elapsed_seconds": 15.3
+}

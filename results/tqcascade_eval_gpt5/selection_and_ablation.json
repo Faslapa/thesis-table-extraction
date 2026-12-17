@@ -1,0 +1,133 @@
+{
+  "threshold_selection": {
+    "n_configurations": 381,
+    "pareto_frontier_size": 38,
+    "rule_A_max_quality": {
+      "accept": 0.95,
+      "rule": 0.7,
+      "local": 0.7,
+      "mean_teds": 0.92,
+      "total_cost": 3.26,
+      "human_review": 3,
+      "frontier_calls": 19
+    },
+    "rule_B_cheapest_within_1pct_of_best": {
+      "accept": 0.75,
+      "rule": 0.7,
+      "local": 0.65,
+      "mean_teds": 0.911,
+      "total_cost": 1.46,
+      "human_review": 1,
+      "frontier_calls": 11
+    },
+    "rule_C_best_quality_per_cost": {
+      "accept": 0.6,
+      "rule": 0.6,
+      "local": 0.6,
+      "mean_teds": 0.8962,
+      "total_cost": 0.08,
+      "human_review": 0,
+      "frontier_calls": 1
+    },
+    "rule_D_knee_point": {
+      "accept": 0.8,
+      "rule": 0.7,
+      "local": 0.65,
+      "mean_teds": 0.9129,
+      "total_cost": 1.62,
+      "human_review": 1,
+      "frontier_calls": 13
+    },
+    "recommended": {
+      "accept": 0.8,
+      "rule": 0.7,
+      "local": 0.65,
+      "mean_teds": 0.9129,
+      "total_cost": 1.62,
+      "human_review": 1,
+      "frontier_calls": 13
+    },
+    "recommendation_rationale": "Rule D, the knee of the Pareto frontier. For a framework whose claim is cost-awareness, the knee is the defensible operating point: it is the configuration past which additional spend buys progressively less quality. Rule B is the alternative if quality is paramount and cost is not a constraint; both are reported so the choice is explicit rather than implied.",
+    "alternative_if_quality_paramount": {
+      "accept": 0.75,
+      "rule": 0.7,
+      "local": 0.65,
+      "mean_teds": 0.911,
+      "total_cost": 1.46,
+      "human_review": 1,
+      "frontier_calls": 11
+    }
+  },
+  "ablation": [
+    {
+      "variant": "full framework",
+      "mean_teds": 0.9005,
+      "mean_teds_damaged": 0.8674,
+      "total_cost": 1.14,
+      "human_review": 1,
+      "frontier_calls": 7,
+      "delta_teds": 0.0,
+      "delta_cost": 0.0
+    },
+    {
+      "variant": "without rule tier",
+      "mean_teds": 0.8901,
+      "mean_teds_damaged": 0.8535,
+      "total_cost": 2.68,
+      "human_review": 2,
+      "frontier_calls": 19,
+      "delta_teds": -0.0104,
+      "delta_cost": 1.54
+    },
+    {
+      "variant": "without local LLM tier",
+      "mean_teds": 0.9131,
+      "mean_teds_damaged": 0.8841,
+      "total_cost": 2.28,
+      "human_review": 2,
+      "frontier_calls": 14,
+      "delta_teds": 0.0126,
+      "delta_cost": 1.14
+    },
+    {
+      "variant": "without frontier tier",
+      "mean_teds": 0.8898,
+      "mean_teds_damaged": 0.8531,
+      "total_cost": 4.64,
+      "human_review": 8,
+      "frontier_calls": 0,
+      "delta_teds": -0.0107,
+      "delta_cost": 3.5
+    },
+    {
+      "variant": "without validation",
+      "mean_teds": 0.8941,
+      "mean_teds_damaged": 0.8587,
+      "total_cost": 0.0,
+      "human_review": 0,
+      "frontier_calls": 0,
+      "delta_teds": -0.0064,
+      "delta_cost": -1.14
+    },
+    {
+      "variant": "without escalation",
+      "mean_teds": 0.8898,
+      "mean_teds_damaged": 0.8531,
+      "total_cost": 6.0,
+      "human_review": 12,
+      "frontier_calls": 0,
+      "delta_teds": -0.0107,
+      "delta_cost": 4.86
+    },
+    {
+      "variant": "without free rules on accept",
+      "mean_teds": 0.8934,
+      "mean_teds_damaged": 0.8578,
+      "total_cost": 1.14,
+      "human_review": 1,
+      "frontier_calls": 7,
+      "delta_teds": -0.0071,
+      "delta_cost": 0.0
+    }
+  ]
+}
