@@ -460,7 +460,7 @@ def experiment_2_overcorrection(records, policy: RoutingPolicy) -> dict:
 # ---------------------------------------------------------------------------
 
 
-def experiment_3_rule_vs_llm(correctors: dict, fault: str = "split_header", size: int = 30) -> dict:
+def experiment_3_rule_vs_llm(correctors: dict, fault: str = "split_header", size: int = 25) -> dict:
     items = bm.build_single_fault_benchmark(fault, size=size, seed=1234)
     rows = [
         {"item_id": item.item_id, "teds_before": teds(item.damaged, item.ground_truth)}
@@ -938,7 +938,7 @@ def main() -> int:
         default="ollama",
         help="openai uses the OpenAI API for the frontier tier (needs OPENAI_API_KEY).",
     )
-    parser.add_argument("--rule-vs-llm-size", type=int, default=30)
+    parser.add_argument("--rule-vs-llm-size", type=int, default=25)
     parser.add_argument("--ocr-experiment-size", type=int, default=20)
     parser.add_argument("--skip-llm", action="store_true")
     parser.add_argument(
